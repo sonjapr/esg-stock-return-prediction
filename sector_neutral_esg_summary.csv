@@ -1,0 +1,6 @@
+Metric,Value,N
+Sector-neutral low ESG-risk group,-0.09877163257051774,98
+Sector-neutral high ESG-risk group,-0.09278392774261512,98
+Low minus high sector-neutral spread,-0.005987704827902618,196
+Spearman corr: within-sector ESG percentile vs excess return,0.0016102084313678086,400
+Spearman corr: ESG risk vs sector-adjusted return,0.0029625947577227364,400

@@ -1,0 +1,4 @@
+Model,Feature_Set,Train_RMSE,Test_RMSE,Train_MAE,Test_MAE,Train_R2,Test_R2
+Random Forest,Traditional only,0.1578,0.1561,0.1133,0.1246,0.3094,-0.016
+Random Forest,ESG only,0.1713,0.1543,0.121,0.119,0.1859,0.0064
+Random Forest,Traditional + ESG,0.1543,0.1564,0.1097,0.1245,0.3392,-0.0207

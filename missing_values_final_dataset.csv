@@ -1,0 +1,27 @@
+Variable,Missing values,Missing percentage
+Controversy_Score,25,6.25
+Employees,4,1.0
+ESG_Risk_Percentile_Num,0,0.0
+Future_12M_Excess_Return,0,0.0
+Future_6M_Excess_Return,0,0.0
+Future_3M_Excess_Return,0,0.0
+Future_12M_Return,0,0.0
+Future_6M_Return,0,0.0
+Future_3M_Return,0,0.0
+Volatility_2023,0,0.0
+Past_6M_Return,0,0.0
+Past_12M_Return,0,0.0
+ESG_Risk_Level,0,0.0
+Symbol,0,0.0
+Ticker,0,0.0
+Governance_Risk,0,0.0
+Social_Risk,0,0.0
+Environmental_Risk,0,0.0
+Total_ESG_Risk,0,0.0
+Industry_esg,0,0.0
+Sector_esg,0,0.0
+Company_esg,0,0.0
+SubIndustry,0,0.0
+Sector,0,0.0
+Company,0,0.0
+Outperformed_6M,0,0.0

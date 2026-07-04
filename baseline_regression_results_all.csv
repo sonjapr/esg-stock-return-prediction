@@ -1,0 +1,10 @@
+Model,Feature_Set,Train_RMSE,Test_RMSE,Train_MAE,Test_MAE,Train_R2,Test_R2
+LASSO Regression,ESG only,0.1883,0.1551,0.1335,0.1197,0.0165,-0.0035
+Ridge Regression,ESG only,0.1879,0.1555,0.1335,0.1188,0.0206,-0.0081
+Linear Regression,ESG only,0.1878,0.1559,0.1338,0.119,0.0214,-0.0137
+LASSO Regression,Traditional + ESG,0.155,0.1576,0.12,0.1231,0.3331,-0.0361
+Ridge Regression,Traditional + ESG,0.1549,0.1586,0.1202,0.1236,0.334,-0.0496
+Linear Regression,Traditional + ESG,0.1549,0.1589,0.1203,0.1237,0.3341,-0.053
+LASSO Regression,Traditional only,0.1559,0.1592,0.1209,0.1251,0.3254,-0.0575
+Ridge Regression,Traditional only,0.1559,0.16,0.1212,0.1253,0.3259,-0.0679
+Linear Regression,Traditional only,0.1559,0.1603,0.1213,0.1255,0.3259,-0.0714

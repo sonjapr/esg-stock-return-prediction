@@ -1,0 +1,4 @@
+Model,Feature_Set,Train_RMSE,Test_RMSE,Train_MAE,Test_MAE,Train_R2,Test_R2
+Linear Regression,Traditional only,0.1559,0.1603,0.1213,0.1255,0.3259,-0.0714
+Linear Regression,ESG only,0.1878,0.1559,0.1338,0.119,0.0214,-0.0137
+Linear Regression,Traditional + ESG,0.1549,0.1589,0.1203,0.1237,0.3341,-0.053

@@ -1,0 +1,16 @@
+Model,Feature_Set,Train_RMSE,Test_RMSE,Train_MAE,Test_MAE,Train_R2,Test_R2
+XGBoost,Traditional only,0.134,0.1462,0.1042,0.1184,0.5021,0.1079
+XGBoost,Traditional + ESG,0.127,0.1513,0.0975,0.1209,0.5522,0.0455
+XGBoost,ESG only,0.156,0.1543,0.1108,0.1161,0.3249,0.0067
+Random Forest,ESG only,0.1713,0.1543,0.121,0.119,0.1859,0.0064
+LASSO Regression,ESG only,0.1883,0.1551,0.1335,0.1197,0.0165,-0.0035
+Ridge Regression,ESG only,0.1879,0.1555,0.1335,0.1188,0.0206,-0.0081
+Linear Regression,ESG only,0.1878,0.1559,0.1338,0.119,0.0214,-0.0137
+Random Forest,Traditional only,0.1578,0.1561,0.1133,0.1246,0.3094,-0.016
+Random Forest,Traditional + ESG,0.1543,0.1564,0.1097,0.1245,0.3392,-0.0207
+LASSO Regression,Traditional + ESG,0.155,0.1576,0.12,0.1231,0.3331,-0.0361
+Ridge Regression,Traditional + ESG,0.1549,0.1586,0.1202,0.1236,0.334,-0.0496
+Linear Regression,Traditional + ESG,0.1549,0.1589,0.1203,0.1237,0.3341,-0.053
+LASSO Regression,Traditional only,0.1559,0.1592,0.1209,0.1251,0.3254,-0.0575
+Ridge Regression,Traditional only,0.1559,0.16,0.1212,0.1253,0.3259,-0.0679
+Linear Regression,Traditional only,0.1559,0.1603,0.1213,0.1255,0.3259,-0.0714

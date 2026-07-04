@@ -1,0 +1,504 @@
+Symbol,Ticker,Company_esg,Sector_esg,Industry_esg,Employees,Total_ESG_Risk,Environmental_Risk,Social_Risk,Governance_Risk,Controversy_Level,Controversy_Score,ESG_Risk_Percentile,ESG_Risk_Level,ESG_Risk_Percentile_Num
+ENPH,ENPH,"Enphase Energy, Inc.",Technology,Solar,3157.0,,,,,,,,,
+EMN,EMN,Eastman Chemical Company,Basic Materials,Specialty Chemicals,14000.0,25.3,12.8,5.8,6.6,Moderate Controversy Level,2.0,50th percentile,Medium,50.0
+DPZ,DPZ,Domino's Pizza Inc.,Consumer Cyclical,Restaurants,6500.0,29.2,10.6,12.2,6.3,Moderate Controversy Level,2.0,66th percentile,Medium,66.0
+DAY,DAY,"Dayforce, Inc.",Technology,Software - Application,9084.0,,,,,,,,,
+DVA,DVA,Davita Inc.,Healthcare,Medical Care Facilities,70000.0,22.6,0.1,14.1,8.4,Moderate Controversy Level,2.0,38th percentile,Medium,38.0
+DRI,DRI,"Darden Restaurants, Inc.",Consumer Cyclical,Restaurants,187384.0,27.5,7.9,15.0,4.6,Moderate Controversy Level,2.0,59th percentile,Medium,59.0
+ZTS,ZTS,Zoetis Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,14100.0,18.8,3.2,6.8,8.7,Moderate Controversy Level,2.0,23rd percentile,Low,23.0
+ZBH,ZBH,"Zimmer Biomet Holdings, Inc.",Healthcare,Medical Devices,18000.0,26.0,3.6,14.5,7.9,Moderate Controversy Level,2.0,53rd percentile,Medium,53.0
+ZBRA,ZBRA,Zebra Technologies Corporation,Technology,Communication Equipment,9750.0,,,,,,,,,
+YUM,YUM,"Yum! Brands, Inc.",Consumer Cyclical,Restaurants,35000.0,20.1,4.5,11.4,4.1,Moderate Controversy Level,2.0,28th percentile,Medium,28.0
+XYL,XYL,Xylem Inc,Industrials,Specialty Industrial Machinery,23000.0,18.1,4.3,8.7,5.2,Low Controversy Level,1.0,21st percentile,Low,21.0
+XEL,XEL,"Xcel Energy, Inc.",Utilities,Utilities - Regulated Electric,11311.0,26.5,12.7,9.3,4.5,Moderate Controversy Level,2.0,55th percentile,Medium,55.0
+WYNN,WYNN,Wynn Resorts Ltd,Consumer Cyclical,Resorts & Casinos,27800.0,25.7,3.4,11.8,10.6,Moderate Controversy Level,2.0,52nd percentile,Medium,52.0
+WTW,WTW,Willis Towers Watson Public Limited Companys,Financial Services,Insurance Brokers,48000.0,18.7,0.1,7.8,10.8,Moderate Controversy Level,2.0,23rd percentile,Low,23.0
+WMB,WMB,Williams Companies Inc.,Energy,Oil & Gas Midstream,5601.0,21.8,8.7,10.1,3.0,Moderate Controversy Level,2.0,35th percentile,Medium,35.0
+WY,WY,Weyerhaeuser Company,Real Estate,REIT - Specialty,9300.0,16.7,9.1,4.2,3.5,Moderate Controversy Level,2.0,16th percentile,Low,16.0
+WRK,WRK,Westrock Company,Consumer Cyclical,Packaging & Containers,56100.0,,,,,,,,,
+WDC,WDC,Western Digital Corp.,Technology,Computer Hardware,53000.0,11.4,1.5,3.9,6.1,Moderate Controversy Level,2.0,4th percentile,Low,4.0
+WST,WST,"West Pharmaceutical Services, Inc.",Healthcare,Medical Instruments & Supplies,10600.0,,,,,,,,,
+WELL,WELL,Welltower Inc.,Real Estate,REIT - Healthcare Facilities,533.0,13.2,4.2,3.5,5.5,Low Controversy Level,1.0,7th percentile,Low,7.0
+WFC,WFC,Wells Fargo & Co.,Financial Services,Banks - Diversified,224824.0,36.2,2.0,14.8,19.4,Severe Controversy Level,5.0,87th percentile,High,87.0
+WEC,WEC,"Wec Energy Group, Inc.",Utilities,Utilities - Regulated Electric,7000.0,27.5,13.4,9.0,5.1,Low Controversy Level,1.0,59th percentile,Medium,59.0
+WAT,WAT,Waters Corp,Healthcare,Diagnostics & Research,7900.0,14.6,1.4,8.2,5.1,None Controversy Level,,10th percentile,Low,10.0
+WM,WM,"Waste Management, Inc.",Industrials,Waste Management,48000.0,16.6,8.1,5.2,3.3,Moderate Controversy Level,2.0,16th percentile,Low,16.0
+WBD,WBD,"Warner Bros. Discovery, Inc. Series a",Communication Services,Entertainment,35300.0,,,,,,,,,
+WMT,WMT,Walmart Inc.,Consumer Defensive,Discount Stores,2100000.0,25.3,5.9,12.4,7.1,Significant Controversy Level,3.0,50th percentile,Medium,50.0
+WBA,WBA,"Walgreens Boots Alliance, Inc",Healthcare,Pharmaceutical Retailers,330000.0,16.3,1.8,9.3,5.2,Significant Controversy Level,3.0,15th percentile,Low,15.0
+WAB,WAB,Wabtec Inc.,Industrials,Railroads,29000.0,23.3,5.4,12.0,6.0,Moderate Controversy Level,2.0,42nd percentile,Medium,42.0
+GWW,GWW,"W.W. Grainger, Inc.",Industrials,Industrial Distribution,23200.0,16.0,4.5,5.6,5.9,Moderate Controversy Level,2.0,14th percentile,Low,14.0
+WRB,WRB,W.R. Berkley Corporation,Financial Services,Insurance - Property & Casualty,8329.0,21.8,2.0,7.9,11.9,Low Controversy Level,1.0,35th percentile,Medium,35.0
+VMC,VMC,Vulcan Materials Company,Basic Materials,Building Materials,10961.0,29.3,13.4,6.8,9.1,Moderate Controversy Level,2.0,66th percentile,Medium,66.0
+VST,VST,Vistra Corp.,Utilities,Utilities - Independent Power Producers,4870.0,,,,,,,,,
+V,V,Visa Inc.,Financial Services,Credit Services,,16.7,1.8,8.2,6.7,Significant Controversy Level,3.0,16th percentile,Low,16.0
+VICI,VICI,Vici Properties Inc.,Real Estate,REIT - Diversified,28.0,,,,,,,,,
+VTRS,VTRS,Viatris Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,33000.0,,,,,,,,,
+VRTX,VRTX,Vertex Pharmaceuticals Inc,Healthcare,Biotechnology,5400.0,22.7,0.8,15.4,6.6,Moderate Controversy Level,2.0,39th percentile,Medium,39.0
+VZ,VZ,Verizon Communications,Communication Services,Telecom Services,104400.0,18.7,3.7,9.6,5.4,Significant Controversy Level,3.0,23rd percentile,Low,23.0
+VRSK,VRSK,"Verisk Analytics, Inc.",Industrials,Consulting Services,7500.0,17.5,0.1,12.5,5.0,Low Controversy Level,1.0,19th percentile,Low,19.0
+VRSN,VRSN,Verisign Inc,Technology,Software - Infrastructure,907.0,21.3,4.7,10.8,5.8,Low Controversy Level,1.0,33rd percentile,Medium,33.0
+VLTO,VLTO,Veralto Corporation,Industrials,Pollution & Treatment Controls,16000.0,,,,,,,,,
+VTR,VTR,"Ventas, Inc.",Real Estate,REIT - Healthcare Facilities,486.0,12.9,3.4,3.9,5.6,None Controversy Level,,6th percentile,Low,6.0
+VLO,VLO,Valero Energy Corporation,Energy,Oil & Gas Refining & Marketing,9886.0,32.6,20.1,7.4,5.0,Moderate Controversy Level,2.0,77th percentile,High,77.0
+UHS,UHS,"Universal Health Services, Inc. Class B",Healthcare,Medical Care Facilities,96700.0,33.0,3.7,20.7,8.6,Significant Controversy Level,3.0,78th percentile,High,78.0
+UNH,UNH,Unitedhealth Group Incorporated,Healthcare,Healthcare Plans,440000.0,15.3,0.0,9.7,5.6,Significant Controversy Level,3.0,12th percentile,Low,12.0
+URI,URI,"United Rentals, Inc.",Industrials,Rental & Leasing Services,26650.0,16.9,5.3,6.1,5.4,Low Controversy Level,1.0,17th percentile,Low,17.0
+UPS,UPS,"United Parcel Service, Inc. Class B",Industrials,Integrated Freight & Logistics,500000.0,18.6,4.2,8.9,5.5,Moderate Controversy Level,2.0,23rd percentile,Low,23.0
+UAL,UAL,"United Airlines Holdings, Inc.",Industrials,Airlines,104500.0,28.6,10.8,12.8,5.0,Moderate Controversy Level,2.0,64th percentile,Medium,64.0
+UNP,UNP,Union Pacific Corp.,Industrials,Railroads,31052.0,23.5,7.3,10.6,5.6,Moderate Controversy Level,2.0,42nd percentile,Medium,42.0
+ULTA,ULTA,"Ulta Beauty, Inc.",Consumer Cyclical,Specialty Retail,20000.0,15.6,4.1,7.3,4.3,Moderate Controversy Level,2.0,13th percentile,Low,13.0
+UDR,UDR,"Udr, Inc.",Real Estate,REIT - Residential,1397.0,13.9,3.7,3.9,6.3,Low Controversy Level,1.0,9th percentile,Low,9.0
+UBER,UBER,"Uber Technologies, Inc.",Technology,Software - Application,30700.0,,,,,,,,,
+USB,USB,U.S. Bancorp,Financial Services,Banks - Regional,70000.0,30.3,1.8,15.5,13.0,Significant Controversy Level,3.0,70th percentile,High,70.0
+TSN,TSN,"Tyson Foods, Inc.",Consumer Defensive,Farm Products,139000.0,35.9,14.0,12.4,9.5,High Controversy Level,4.0,85th percentile,High,85.0
+TYL,TYL,"Tyler Technologies, Inc.",Technology,Software - Application,7305.0,,,,,,,,,
+TFC,TFC,Truist Financial Corporation,Financial Services,Banks - Regional,49218.0,,,,,,,,,
+TRMB,TRMB,Trimble Inc.,Technology,Scientific & Technical Instruments,12700.0,12.4,3.8,3.4,5.2,None Controversy Level,,6th percentile,Low,6.0
+TDG,TDG,Transdigm Group Incorporated,Industrials,Aerospace & Defense,15500.0,38.7,12.0,17.7,9.0,Moderate Controversy Level,2.0,90th percentile,High,90.0
+TT,TT,Trane Technologies Plc,Industrials,Building Products & Equipment,40000.0,15.2,4.4,5.7,5.1,Moderate Controversy Level,2.0,12th percentile,Low,12.0
+TSCO,TSCO,Tractor Supply Co,Consumer Cyclical,Specialty Retail,50000.0,16.1,3.4,8.2,4.5,Moderate Controversy Level,2.0,14th percentile,Low,14.0
+TJX,TJX,"Tjx Companies, Inc.",Consumer Cyclical,Apparel Retail,349000.0,14.4,1.9,7.7,4.8,Moderate Controversy Level,2.0,10th percentile,Low,10.0
+TMO,TMO,"Thermo Fisher Scientific, Inc.",Healthcare,Diagnostics & Research,122000.0,12.8,1.4,4.9,6.5,Significant Controversy Level,3.0,6th percentile,Low,6.0
+DIS,DIS,The Walt Disney Company,Communication Services,Entertainment,173250.0,15.7,0.0,9.0,6.7,Moderate Controversy Level,2.0,13th percentile,Low,13.0
+TRV,TRV,"The Travelers Companies, Inc.",Financial Services,Insurance - Property & Casualty,32967.0,20.3,1.0,9.3,10.0,Low Controversy Level,1.0,29th percentile,Medium,29.0
+SO,SO,The Southern Company,Utilities,Utilities - Regulated Electric,27819.0,33.0,14.7,11.0,7.3,Moderate Controversy Level,2.0,78th percentile,High,78.0
+SHW,SHW,The Sherwin-Williams Company,Basic Materials,Specialty Chemicals,64088.0,29.4,14.3,9.2,5.8,Moderate Controversy Level,2.0,66th percentile,Medium,66.0
+MOS,MOS,The Mosaic Company,Basic Materials,Agricultural Inputs,14049.0,33.5,13.9,11.1,8.6,Moderate Controversy Level,2.0,80th percentile,High,80.0
+KR,KR,The Kroger Co.,Consumer Defensive,Grocery Stores,414000.0,21.3,6.6,9.1,5.6,Significant Controversy Level,3.0,33rd percentile,Medium,33.0
+KHC,KHC,The Kraft Heinz Company,Consumer Defensive,Packaged Foods,36000.0,33.7,13.5,14.1,6.2,Significant Controversy Level,3.0,80th percentile,High,80.0
+SJM,SJM,The J.M. Smucker Company,Consumer Defensive,Packaged Foods,5800.0,30.5,12.9,12.0,5.6,Moderate Controversy Level,2.0,71st percentile,High,71.0
+IPG,IPG,"The Interpublic Group of Companies, Inc.",Communication Services,Advertising Agencies,56800.0,10.3,0.0,5.0,5.3,Low Controversy Level,1.0,3rd percentile,Low,3.0
+HSY,HSY,The Hershey Company,Consumer Defensive,Confectioners,18650.0,26.0,10.5,10.4,5.1,Significant Controversy Level,3.0,53rd percentile,Medium,53.0
+HIG,HIG,"The Hartford Financial Services Group, Inc.",Financial Services,Insurance - Property & Casualty,18700.0,16.6,1.8,7.2,7.6,Low Controversy Level,1.0,16th percentile,Low,16.0
+EL,EL,The Estee Lauder Companies Inc. Class A,Consumer Defensive,Household & Personal Products,44020.0,25.5,6.9,11.1,7.5,Moderate Controversy Level,2.0,51st percentile,Medium,51.0
+COO,COO,"The Cooper Companies, Inc.",Healthcare,Medical Instruments & Supplies,15000.0,17.5,2.7,8.8,6.0,Moderate Controversy Level,2.0,19th percentile,Low,19.0
+CI,CI,The Cigna Group,Healthcare,Healthcare Plans,70325.0,11.6,0.0,6.0,5.7,Moderate Controversy Level,2.0,3rd percentile,Low,3.0
+SCHW,SCHW,The Charles Schwab Corporation,Financial Services,Capital Markets,32600.0,23.3,2.4,8.9,11.9,Moderate Controversy Level,2.0,41st percentile,Medium,41.0
+ALL,ALL,The Allstate Corporation,Financial Services,Insurance - Property & Casualty,53000.0,22.0,1.0,10.1,10.9,Moderate Controversy Level,2.0,36th percentile,Medium,36.0
+TXT,TXT,"Textron, Inc.",Industrials,Aerospace & Defense,35000.0,33.6,10.9,16.1,6.6,Moderate Controversy Level,2.0,80th percentile,High,80.0
+TXN,TXN,Texas Instruments Incorporated,Technology,Semiconductors,34000.0,20.6,7.8,6.0,6.9,Moderate Controversy Level,2.0,30th percentile,Medium,30.0
+TSLA,TSLA,"Tesla, Inc.",Consumer Cyclical,Auto Manufacturers,140473.0,25.2,3.3,14.1,7.8,Significant Controversy Level,3.0,50th percentile,Medium,50.0
+TER,TER,"Teradyne, Inc.",Technology,Semiconductor Equipment & Materials,6600.0,17.0,7.1,4.9,5.0,None Controversy Level,,17th percentile,Low,17.0
+TFX,TFX,Teleflex Incorporated,Healthcare,Medical Instruments & Supplies,14500.0,29.6,4.8,16.1,8.7,Moderate Controversy Level,2.0,67th percentile,Medium,67.0
+TDY,TDY,Teledyne Technologies Incorporated,Technology,Scientific & Technical Instruments,14900.0,,,,,,,,,
+TEL,TEL,Te Connectivity Ltd,Technology,Electronic Components,85000.0,14.8,5.8,4.4,4.6,None Controversy Level,,11th percentile,Low,11.0
+TGT,TGT,Target Corporation,Consumer Defensive,Discount Stores,415000.0,14.4,1.9,7.6,4.9,Significant Controversy Level,3.0,10th percentile,Low,10.0
+TRGP,TRGP,Targa Resources Corp.,Energy,Oil & Gas Midstream,3182.0,33.2,14.2,14.8,4.2,Moderate Controversy Level,2.0,79th percentile,High,79.0
+TPR,TPR,"Tapestry, Inc.",Consumer Cyclical,Luxury Goods,12600.0,14.8,1.1,8.6,5.2,Moderate Controversy Level,2.0,11th percentile,Low,11.0
+TTWO,TTWO,Take-Two Interactive Software Inc,Communication Services,Electronic Gaming & Multimedia,12371.0,,,,,,,,,
+TMUS,TMUS,"T-Mobile Us, Inc.",Communication Services,Telecom Services,67000.0,24.6,4.2,13.4,7.1,Significant Controversy Level,3.0,47th percentile,Medium,47.0
+TROW,TROW,T Rowe Price Group Inc,Financial Services,Asset Management,7878.0,16.9,2.4,8.9,5.6,Low Controversy Level,1.0,17th percentile,Low,17.0
+SYY,SYY,Sysco Corporation,Consumer Defensive,Food Distribution,72000.0,15.9,5.4,6.1,4.5,Moderate Controversy Level,2.0,14th percentile,Low,14.0
+SNPS,SNPS,Synopsys Inc,Technology,Software - Infrastructure,20300.0,14.4,3.3,6.9,4.2,None Controversy Level,,10th percentile,Low,10.0
+SYF,SYF,Synchrony Financial,Financial Services,Credit Services,20000.0,17.3,0.1,9.9,7.3,Moderate Controversy Level,2.0,18th percentile,Low,18.0
+SMCI,SMCI,"Super Micro Computer, Inc.",Technology,Computer Hardware,5126.0,,,,,,,,,
+SYK,SYK,Stryker Corporation,Healthcare,Medical Devices,52000.0,28.3,4.0,13.2,11.0,Moderate Controversy Level,2.0,62nd percentile,Medium,62.0
+STE,STE,Steris Plc,Healthcare,Medical Devices,18000.0,,,,,,,,,
+STLD,STLD,Steel Dynamics Inc,Basic Materials,Steel,12600.0,33.0,10.6,14.4,8.1,Low Controversy Level,1.0,78th percentile,High,78.0
+STT,STT,State Street Corporation,Financial Services,Asset Management,45871.0,24.1,1.6,12.9,9.5,Low Controversy Level,1.0,45th percentile,Medium,45.0
+SBUX,SBUX,Starbucks Corp,Consumer Cyclical,Restaurants,381000.0,24.7,5.8,14.6,4.3,Significant Controversy Level,3.0,48th percentile,Medium,48.0
+SWK,SWK,"Stanley Black & Decker, Inc.",Industrials,Tools & Accessories,50000.0,25.3,5.0,12.5,7.8,Moderate Controversy Level,2.0,50th percentile,Medium,50.0
+LUV,LUV,Southwest Airlines Co.,Industrials,Airlines,74695.0,30.7,11.0,13.7,5.9,Moderate Controversy Level,2.0,71st percentile,High,71.0
+SOLV,SOLV,Solventum Corporation,Healthcare,Health Information Services,22000.0,,,,,,,,,
+SNA,SNA,Snap-on Incorporated,Industrials,Tools & Accessories,13200.0,30.5,9.0,13.9,7.6,Moderate Controversy Level,2.0,71st percentile,High,71.0
+SWKS,SWKS,Skyworks Solutions Inc,Technology,Semiconductors,9750.0,28.0,11.8,8.9,7.2,Low Controversy Level,1.0,61st percentile,Medium,61.0
+SPG,SPG,"Simon Property Group, Inc.",Real Estate,REIT - Retail,2500.0,14.0,3.8,4.0,6.2,Low Controversy Level,1.0,9th percentile,Low,9.0
+NOW,NOW,"Servicenow, Inc.",Technology,Software - Application,22668.0,16.6,4.0,6.0,6.6,None Controversy Level,,16th percentile,Low,16.0
+SRE,SRE,Sempra,Utilities,Utilities - Diversified,16835.0,23.6,10.9,7.8,4.9,Moderate Controversy Level,2.0,43rd percentile,Medium,43.0
+STX,STX,Seagate Technology Holdings Plcs,Technology,Computer Hardware,33400.0,10.7,1.6,3.8,5.3,Low Controversy Level,1.0,2nd percentile,Low,2.0
+SLB,SLB,Schlumberger Limited,Energy,Oil & Gas Equipment & Services,111000.0,20.3,8.1,6.3,5.9,Low Controversy Level,1.0,29th percentile,Medium,29.0
+SBAC,SBAC,Sba Communications Corp,Real Estate,REIT - Specialty,1787.0,11.6,3.1,3.2,5.2,None Controversy Level,,4th percentile,Low,4.0
+CRM,CRM,"Salesforce, Inc.",Technology,Software - Application,72682.0,14.9,2.0,7.5,5.4,Low Controversy Level,1.0,11th percentile,Low,11.0
+SPGI,SPGI,S&p Global Inc.,Financial Services,Financial Data & Stock Exchanges,40450.0,13.0,0.0,6.2,6.8,Low Controversy Level,1.0,7th percentile,Low,7.0
+RTX,RTX,Rtx Corporation,Industrials,Aerospace & Defense,185000.0,,,,,,,,,
+RCL,RCL,Royal Caribbean Group,Consumer Cyclical,Travel Services,98100.0,20.7,8.1,7.7,4.9,Significant Controversy Level,3.0,31st percentile,Medium,31.0
+ROST,ROST,Ross Stores Inc,Consumer Cyclical,Apparel Retail,108000.0,18.2,1.8,10.8,5.7,Moderate Controversy Level,2.0,21st percentile,Low,21.0
+ROP,ROP,"Roper Technologies, Inc.",Technology,Software - Application,16800.0,20.4,4.7,9.7,6.1,None Controversy Level,,30th percentile,Medium,30.0
+ROL,ROL,"Rollins, Inc.",Consumer Cyclical,Personal Services,19000.0,19.3,1.8,10.6,6.9,Low Controversy Level,1.0,26th percentile,Low,26.0
+ROK,ROK,"Rockwell Automation, Inc.",Industrials,Specialty Industrial Machinery,29000.0,17.7,5.4,6.6,5.7,Moderate Controversy Level,2.0,19th percentile,Low,19.0
+RHI,RHI,Robert Half Inc.,Industrials,Staffing & Employment Services,15000.0,10.9,0.1,7.4,3.4,Low Controversy Level,1.0,3rd percentile,Low,3.0
+RVTY,RVTY,"Revvity, Inc.",Healthcare,Diagnostics & Research,11000.0,16.7,0.8,10.1,5.8,Moderate Controversy Level,2.0,16th percentile,Low,16.0
+RMD,RMD,Resmed Inc.,Healthcare,Medical Instruments & Supplies,,26.4,3.5,12.4,10.4,Low Controversy Level,1.0,55th percentile,Medium,55.0
+RSG,RSG,Republic Services Inc.,Industrials,Waste Management,41000.0,20.9,11.2,6.0,3.7,Significant Controversy Level,3.0,31st percentile,Medium,31.0
+RF,RF,Regions Financial Corp.,Financial Services,Banks - Regional,20101.0,16.9,1.8,6.7,8.4,Moderate Controversy Level,2.0,17th percentile,Low,17.0
+REGN,REGN,Regeneron Pharmaceuticals Inc,Healthcare,Biotechnology,13677.0,18.0,0.3,11.0,6.7,Moderate Controversy Level,2.0,21st percentile,Low,21.0
+REG,REG,Regency Centers Corporation,Real Estate,REIT - Retail,492.0,11.7,3.7,3.2,4.8,None Controversy Level,,5th percentile,Low,5.0
+O,O,Realty Income Corporation,Real Estate,REIT - Retail,418.0,15.5,4.4,5.3,5.7,Moderate Controversy Level,2.0,13th percentile,Low,13.0
+RJF,RJF,"Raymond James Financial, Inc.",Financial Services,Capital Markets,18000.0,27.0,2.3,11.2,13.4,Moderate Controversy Level,2.0,57th percentile,Medium,57.0
+RL,RL,Ralph Lauren Corporation,Consumer Cyclical,Apparel Manufacturing,14800.0,14.6,1.2,7.8,5.6,Moderate Controversy Level,2.0,10th percentile,Low,10.0
+DGX,DGX,Quest Diagnostics Inc.,Healthcare,Diagnostics & Research,50000.0,21.2,0.1,13.1,8.0,Significant Controversy Level,3.0,33rd percentile,Medium,33.0
+PWR,PWR,"Quanta Services, Inc.",Industrials,Engineering & Construction,52500.0,36.9,12.1,15.7,9.0,Moderate Controversy Level,2.0,88th percentile,High,88.0
+QCOM,QCOM,Qualcomm Inc,Technology,Semiconductors,50000.0,15.4,5.3,4.5,5.6,Significant Controversy Level,3.0,12th percentile,Low,12.0
+QRVO,QRVO,"Qorvo, Inc.",Technology,Semiconductors,8700.0,28.5,12.3,8.5,7.7,None Controversy Level,,63rd percentile,Medium,63.0
+PHM,PHM,"Pultegroup, Inc.",Consumer Cyclical,Residential Construction,6382.0,21.4,9.2,7.3,4.9,Moderate Controversy Level,2.0,34th percentile,Medium,34.0
+PSA,PSA,Public Storage,Real Estate,REIT - Industrial,6200.0,13.1,4.7,2.6,5.7,Low Controversy Level,1.0,7th percentile,Low,7.0
+PEG,PEG,Public Service Enterprise Group Incorporated,Utilities,Utilities - Regulated Electric,12543.0,27.2,12.5,9.3,5.5,Moderate Controversy Level,2.0,58th percentile,Medium,58.0
+PTC,PTC,"Ptc, Inc",Technology,Software - Application,7438.0,18.9,4.9,8.6,5.4,None Controversy Level,,24th percentile,Low,24.0
+PRU,PRU,"Prudential Financial, Inc.",Financial Services,Insurance - Life,40366.0,19.9,0.6,10.0,9.3,Low Controversy Level,1.0,28th percentile,Low,28.0
+PLD,PLD,"Prologis, Inc.",Real Estate,REIT - Industrial,2574.0,10.3,2.7,2.5,5.0,Low Controversy Level,1.0,3rd percentile,Low,3.0
+PGR,PGR,Progressive Corporation,Financial Services,Insurance - Property & Casualty,61432.0,20.0,1.5,8.5,10.1,Moderate Controversy Level,2.0,28th percentile,Medium,28.0
+PG,PG,Procter & Gamble Company,Consumer Defensive,Household & Personal Products,107000.0,28.6,9.6,12.2,6.7,Significant Controversy Level,3.0,63rd percentile,Medium,63.0
+PFG,PFG,"Principal Financial Group, Inc.",Financial Services,Asset Management,19800.0,14.2,0.8,5.8,7.6,Low Controversy Level,1.0,9th percentile,Low,9.0
+PPL,PPL,Ppl Corporation,Utilities,Utilities - Regulated Electric,6629.0,31.3,17.1,8.9,5.3,Moderate Controversy Level,2.0,74th percentile,High,74.0
+PPG,PPG,"Ppg Industries, Inc.",Basic Materials,Specialty Chemicals,50000.0,25.2,11.0,7.7,6.5,Moderate Controversy Level,2.0,50th percentile,Medium,50.0
+POOL,POOL,Pool Corporation,Industrials,Industrial Distribution,6000.0,,,,,,,,,
+PNC,PNC,Pnc Financial Services Group,Financial Services,Banks - Regional,54441.0,26.1,1.9,13.3,10.8,Significant Controversy Level,3.0,53rd percentile,Medium,53.0
+PNW,PNW,Pinnacle West Capital Corporation,Utilities,Utilities - Regulated Electric,6133.0,30.8,14.7,10.2,5.8,Low Controversy Level,1.0,72nd percentile,High,72.0
+PSX,PSX,Phillips 66,Energy,Oil & Gas Refining & Marketing,14000.0,35.4,20.8,8.8,5.8,Significant Controversy Level,3.0,84th percentile,High,84.0
+PM,PM,Philip Morris International Inc.,Consumer Defensive,Tobacco,82700.0,28.5,3.4,13.5,11.5,Significant Controversy Level,3.0,63rd percentile,Medium,63.0
+PCG,PCG,Pg&e Corporation,Utilities,Utilities - Regulated Electric,28010.0,30.4,9.6,15.4,5.4,High Controversy Level,4.0,70th percentile,High,70.0
+PFE,PFE,Pfizer Inc.,Healthcare,Drug Manufacturers - General,88000.0,24.6,2.1,12.9,9.6,Significant Controversy Level,3.0,47th percentile,Medium,47.0
+PEP,PEP,"Pepsico, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,318000.0,22.1,7.3,9.6,5.2,Significant Controversy Level,3.0,36th percentile,Medium,36.0
+PNR,PNR,Pentair Plc,Industrials,Specialty Industrial Machinery,10500.0,22.1,6.0,10.0,6.1,Low Controversy Level,1.0,36th percentile,Medium,36.0
+PYPL,PYPL,"Paypal Holdings, Inc.",Financial Services,Credit Services,27200.0,17.8,2.8,9.2,5.8,Moderate Controversy Level,2.0,20th percentile,Low,20.0
+PAYC,PAYC,"Paycom Software, Inc.",Technology,Software - Application,7308.0,,,,,,,,,
+PAYX,PAYX,Paychex Inc,Industrials,Staffing & Employment Services,16000.0,16.7,3.2,7.2,6.4,Low Controversy Level,1.0,16th percentile,Low,16.0
+PH,PH,Parker-Hannifin Corporation,Industrials,Specialty Industrial Machinery,62730.0,29.5,9.5,13.8,6.2,Moderate Controversy Level,2.0,67th percentile,Medium,67.0
+PARA,PARA,Paramount Global Class B,Communication Services,Entertainment,21900.0,15.0,0.1,7.5,7.4,Significant Controversy Level,3.0,11th percentile,Low,11.0
+PANW,PANW,"Palo Alto Networks, Inc.",Technology,Software - Infrastructure,15166.0,13.9,0.7,7.6,5.6,Low Controversy Level,1.0,9th percentile,Low,9.0
+PKG,PKG,Packaging Corp of America,Consumer Cyclical,Packaging & Containers,14900.0,18.6,14.0,1.1,3.6,Low Controversy Level,1.0,23rd percentile,Low,23.0
+PCAR,PCAR,Paccar Inc,Industrials,Farm & Heavy Construction Machinery,32400.0,27.6,8.4,11.0,8.3,Significant Controversy Level,3.0,60th percentile,Medium,60.0
+OTIS,OTIS,Otis Worldwide Corporation,Industrials,Specialty Industrial Machinery,71000.0,,,,,,,,,
+ORCL,ORCL,Oracle Corp,Technology,Software - Infrastructure,164000.0,13.9,0.5,7.8,5.6,Moderate Controversy Level,2.0,9th percentile,Low,9.0
+OKE,OKE,"Oneok, Inc.",Energy,Oil & Gas Midstream,4775.0,25.1,10.8,11.0,3.3,Low Controversy Level,1.0,50th percentile,Medium,50.0
+ON,ON,On Semiconductor Corp,Technology,Semiconductors,30000.0,22.4,11.8,5.7,4.9,Low Controversy Level,1.0,38th percentile,Medium,38.0
+OMC,OMC,Omnicom Group Inc.,Communication Services,Advertising Agencies,75900.0,16.3,0.1,9.3,6.9,Low Controversy Level,1.0,15th percentile,Low,15.0
+ODFL,ODFL,Old Dominion Freight Line,Industrials,Trucking,22891.0,,,,,,,,,
+OXY,OXY,Occidental Petroleum Corporation,Energy,Oil & Gas E&P,12570.0,41.7,25.0,9.7,7.0,Moderate Controversy Level,2.0,93rd percentile,Severe,93.0
+ORLY,ORLY,"O'reilly Automotive, Inc.",Consumer Cyclical,Specialty Retail,90601.0,12.1,0.1,8.1,3.8,Low Controversy Level,1.0,5th percentile,Low,5.0
+NXPI,NXPI,Nxp Semiconductors N.v.,Technology,Semiconductors,34200.0,19.8,8.6,5.4,5.8,Low Controversy Level,1.0,27th percentile,Low,27.0
+NVR,NVR,"Nvr, Inc.",Consumer Cyclical,Residential Construction,6300.0,20.3,7.2,7.8,5.2,Low Controversy Level,1.0,29th percentile,Medium,29.0
+NVDA,NVDA,Nvidia Corp,Technology,Semiconductors,29600.0,13.6,2.3,4.9,6.3,Moderate Controversy Level,2.0,8th percentile,Low,8.0
+NUE,NUE,Nucor Corporation,Basic Materials,Steel,32000.0,32.8,9.3,14.7,8.8,Moderate Controversy Level,2.0,78th percentile,High,78.0
+NRG,NRG,"Nrg Energy, Inc.",Utilities,Utilities - Independent Power Producers,18131.0,32.0,16.8,9.5,5.7,Moderate Controversy Level,2.0,75th percentile,High,75.0
+NCLH,NCLH,Norwegian Cruise Line Holdings Ltd.s,Consumer Cyclical,Travel Services,41000.0,25.9,9.0,10.9,6.1,Moderate Controversy Level,2.0,53rd percentile,Medium,53.0
+NOC,NOC,Northrop Grumman Corp.,Industrials,Aerospace & Defense,101000.0,27.5,7.8,14.4,5.4,Moderate Controversy Level,2.0,59th percentile,Medium,59.0
+NTRS,NTRS,Northern Trust Corp,Financial Services,Asset Management,23000.0,23.9,1.9,11.8,10.2,Moderate Controversy Level,2.0,44th percentile,Medium,44.0
+NSC,NSC,Norfolk Southern Corp.,Industrials,Railroads,20700.0,23.9,8.0,10.5,5.4,Significant Controversy Level,3.0,44th percentile,Medium,44.0
+NDSN,NDSN,Nordson Corp,Industrials,Specialty Industrial Machinery,7700.0,24.9,8.2,11.6,5.1,Low Controversy Level,1.0,49th percentile,Medium,49.0
+NI,NI,Nisource Inc.,Utilities,Utilities - Regulated Gas,7364.0,26.0,12.0,9.2,4.9,Significant Controversy Level,3.0,53rd percentile,Medium,53.0
+NKE,NKE,"Nike, Inc.",Consumer Cyclical,Footwear & Accessories,83700.0,19.6,3.0,10.0,6.7,Significant Controversy Level,3.0,27th percentile,Low,27.0
+NEE,NEE,"Nextra Energy, Inc.",Utilities,Utilities - Regulated Electric,16800.0,23.3,9.4,8.3,5.6,Moderate Controversy Level,2.0,41st percentile,Medium,41.0
+NWS,NWS,News Corporation Class B,Communication Services,Entertainment,25000.0,,,,,,,,,
+NWSA,NWSA,News Corporation Class A,Communication Services,Entertainment,25000.0,11.5,0.0,4.7,6.7,Moderate Controversy Level,2.0,4th percentile,Low,4.0
+NEM,NEM,Newmont Corporation,Basic Materials,Gold,21700.0,20.5,7.1,8.2,5.2,Significant Controversy Level,3.0,30th percentile,Medium,30.0
+NFLX,NFLX,Netflix Inc,Communication Services,Entertainment,13000.0,16.4,0.1,7.3,9.0,Moderate Controversy Level,2.0,15th percentile,Low,15.0
+NTAP,NTAP,"Netapp, Inc",Technology,Computer Hardware,,15.4,2.2,7.7,5.5,Low Controversy Level,1.0,12th percentile,Low,12.0
+NDAQ,NDAQ,"Nasdaq, Inc.",Financial Services,Financial Data & Stock Exchanges,8568.0,13.1,0.0,5.6,7.4,Low Controversy Level,1.0,7th percentile,Low,7.0
+MSCI,MSCI,"Msci, Inc.",Financial Services,Financial Data & Stock Exchanges,5858.0,16.3,1.6,7.0,7.7,Low Controversy Level,1.0,15th percentile,Low,15.0
+MSI,MSI,"Motorola Solutions, Inc.",Technology,Communication Equipment,21000.0,13.1,2.3,5.1,5.8,Low Controversy Level,1.0,7th percentile,Low,7.0
+MS,MS,Morgan Stanley,Financial Services,Capital Markets,80000.0,24.6,1.1,12.9,10.5,Moderate Controversy Level,2.0,47th percentile,Medium,47.0
+MCO,MCO,Moody's Corporation,Financial Services,Financial Data & Stock Exchanges,15439.0,15.8,1.6,6.1,8.1,Moderate Controversy Level,2.0,14th percentile,Low,14.0
+MNST,MNST,Monster Beverage Corporation,Consumer Defensive,Beverages - Non-Alcoholic,5254.0,29.2,12.1,12.0,5.1,Moderate Controversy Level,2.0,66th percentile,Medium,66.0
+MPWR,MPWR,"Monolithic Power Systems, Inc.",Technology,Semiconductors,3564.0,,,,,,,,,
+MDLZ,MDLZ,"Mondelez International, Inc. Class A",Consumer Defensive,Confectioners,91000.0,22.0,7.2,9.4,5.4,Significant Controversy Level,3.0,36th percentile,Medium,36.0
+TAP,TAP,Molson Coors Beverage Company Class B,Consumer Defensive,Beverages - Brewers,16500.0,21.4,7.3,8.6,5.5,Moderate Controversy Level,2.0,33rd percentile,Medium,33.0
+MOH,MOH,"Molina Healthcare, Inc.",Healthcare,Healthcare Plans,18000.0,,,,,,,,,
+MHK,MHK,"Mohawk Industries, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances",43300.0,14.1,5.8,4.2,4.2,Moderate Controversy Level,2.0,9th percentile,Low,9.0
+MRNA,MRNA,"Moderna, Inc.",Healthcare,Biotechnology,5600.0,,,,,,,,,
+MAA,MAA,"Mid-America Apartment Communities, Inc.",Real Estate,REIT - Residential,2427.0,13.1,3.9,3.0,6.3,Low Controversy Level,1.0,7th percentile,Low,7.0
+MSFT,MSFT,Microsoft Corp,Technology,Software - Infrastructure,221000.0,15.1,1.5,7.5,6.1,Significant Controversy Level,3.0,11th percentile,Low,11.0
+MU,MU,"Micron Technology, Inc.",Technology,Semiconductors,43000.0,18.2,7.2,5.5,5.5,Moderate Controversy Level,2.0,21st percentile,Low,21.0
+MCHP,MCHP,Microchip Technology Inc,Technology,Semiconductors,22300.0,31.8,15.3,9.2,7.4,Low Controversy Level,1.0,75th percentile,High,75.0
+MGM,MGM,Mgm Resorts International,Consumer Cyclical,Resorts & Casinos,58000.0,24.8,1.3,13.0,10.5,Moderate Controversy Level,2.0,48th percentile,Medium,48.0
+MTD,MTD,Mettler-Toledo International,Healthcare,Diagnostics & Research,16000.0,13.1,1.0,7.4,4.7,None Controversy Level,,7th percentile,Low,7.0
+MET,MET,"Metlife, Inc.",Financial Services,Insurance - Life,45000.0,16.4,0.7,7.0,8.8,Moderate Controversy Level,2.0,15th percentile,Low,15.0
+META,META,"Meta Platforms, Inc. Class A",Communication Services,Internet Content & Information,69329.0,34.1,2.7,21.1,10.3,High Controversy Level,4.0,81st percentile,High,81.0
+MRK,MRK,"Merck & Co., Inc.",Healthcare,Drug Manufacturers - General,70000.0,21.4,1.9,10.6,8.9,Significant Controversy Level,3.0,34th percentile,Medium,34.0
+MDT,MDT,Medtronic Plc,Healthcare,Medical Devices,95000.0,22.8,1.8,13.4,7.6,Significant Controversy Level,3.0,39th percentile,Medium,39.0
+MCK,MCK,Mckesson Corporation,Healthcare,Medical Distribution,45000.0,15.2,1.6,7.3,6.3,Significant Controversy Level,3.0,12th percentile,Low,12.0
+MCD,MCD,Mcdonald's Corporation,Consumer Cyclical,Restaurants,100000.0,26.0,7.6,12.6,5.8,Significant Controversy Level,3.0,53rd percentile,Medium,53.0
+MKC,MKC,"Mccormick & Company, Incorporated Non-Vtg Cs",Consumer Defensive,Packaged Foods,13800.0,26.1,9.6,11.1,5.3,Moderate Controversy Level,2.0,53rd percentile,Medium,53.0
+MTCH,MTCH,"Match Group, Inc",Communication Services,Internet Content & Information,2600.0,,,,,,,,,
+MA,MA,Mastercard Incorporated,Financial Services,Credit Services,33400.0,17.1,2.2,6.7,8.3,High Controversy Level,4.0,17th percentile,Low,17.0
+MAS,MAS,Masco Corporation,Industrials,Building Products & Equipment,18000.0,22.2,9.7,5.6,6.8,Low Controversy Level,1.0,37th percentile,Medium,37.0
+MLM,MLM,Martin Marietta Materials,Basic Materials,Building Materials,9400.0,30.1,16.7,4.8,8.7,Moderate Controversy Level,2.0,69th percentile,High,69.0
+MMC,MMC,"Marsh & Mclennan Companies, Inc.",Financial Services,Insurance Brokers,85000.0,21.1,0.1,11.3,9.7,Moderate Controversy Level,2.0,32nd percentile,Medium,32.0
+MAR,MAR,Marriot International Class A,Consumer Cyclical,Lodging,411000.0,21.4,8.6,9.2,3.7,Significant Controversy Level,3.0,34th percentile,Medium,34.0
+MKTX,MKTX,Marketaxess Holdings Inc.,Financial Services,Capital Markets,881.0,,,,,,,,,
+MPC,MPC,Marathon Petroleum Corporation,Energy,Oil & Gas Refining & Marketing,18200.0,30.5,17.1,8.1,5.3,Significant Controversy Level,3.0,71st percentile,High,71.0
+MRO,MRO,Marathon Oil Corporation,Energy,Oil & Gas E&P,1681.0,37.7,21.1,9.1,7.6,Moderate Controversy Level,2.0,89th percentile,High,89.0
+MTB,MTB,M&t Bank Corp.,Financial Services,Banks - Regional,21927.0,26.5,2.6,10.3,13.6,Low Controversy Level,1.0,55th percentile,Medium,55.0
+LYB,LYB,Lyondellbasell Industries N.v. Class A,Basic Materials,Specialty Chemicals,20000.0,20.7,13.5,2.1,5.1,Moderate Controversy Level,2.0,31st percentile,Medium,31.0
+LULU,LULU,Lululemon Athletica Inc.,Consumer Cyclical,Apparel Retail,38000.0,16.9,1.6,9.9,5.5,Moderate Controversy Level,2.0,17th percentile,Low,17.0
+LOW,LOW,Lowe's Companies Inc.,Consumer Cyclical,Home Improvement Retail,300000.0,11.8,3.3,5.3,3.2,Moderate Controversy Level,2.0,5th percentile,Low,5.0
+L,L,Loews Corporation,Financial Services,Insurance - Property & Casualty,12280.0,16.4,0.6,4.3,11.5,Moderate Controversy Level,2.0,15th percentile,Low,15.0
+LMT,LMT,Lockheed Martin Corp.,Industrials,Aerospace & Defense,122000.0,30.2,8.0,15.1,7.1,Significant Controversy Level,3.0,70th percentile,High,70.0
+LKQ,LKQ,Lkq Corporation,Consumer Cyclical,Auto Parts,49000.0,11.1,3.8,4.0,3.3,Moderate Controversy Level,2.0,4th percentile,Low,4.0
+LYV,LYV,Live Nation Entertainment Inc.,Communication Services,Entertainment,14700.0,,,,,,,,,
+LIN,LIN,Linde Plc,Basic Materials,Specialty Chemicals,66195.0,,,,,,,,,
+LEN,LEN,Lennar Corporation Class A,Consumer Cyclical,Residential Construction,12284.0,25.4,11.3,8.6,5.6,Moderate Controversy Level,2.0,51st percentile,Medium,51.0
+LDOS,LDOS,"Leidos Holdings, Inc.",Technology,Information Technology Services,47000.0,17.6,3.4,9.0,5.3,Moderate Controversy Level,2.0,19th percentile,Low,19.0
+LVS,LVS,Las Vegas Sands Corp.,Consumer Cyclical,Resorts & Casinos,38400.0,18.7,2.3,7.7,8.7,Moderate Controversy Level,2.0,23rd percentile,Low,23.0
+LW,LW,"Lamb Weston Holdings, Inc.",Consumer Defensive,Packaged Foods,10200.0,,,,,,,,,
+LRCX,LRCX,Lam Research Corp,Technology,Semiconductor Equipment & Materials,17200.0,13.6,4.5,4.0,5.1,Low Controversy Level,1.0,8th percentile,Low,8.0
+LH,LH,Labcorp Holdings Inc.,Healthcare,Diagnostics & Research,67000.0,19.7,0.4,12.7,6.6,Moderate Controversy Level,2.0,27th percentile,Low,27.0
+LHX,LHX,"L3harris Technologies, Inc.",Industrials,Aerospace & Defense,50000.0,,,,,,,,,
+KLAC,KLAC,Kla Corporation,Technology,Semiconductor Equipment & Materials,15000.0,17.2,7.4,5.1,4.6,None Controversy Level,,18th percentile,Low,18.0
+KMI,KMI,"Kinder Morgan, Inc.",Energy,Oil & Gas Midstream,10891.0,19.0,8.3,7.2,3.5,Moderate Controversy Level,2.0,24th percentile,Low,24.0
+KIM,KIM,Kimco Realty Corp.,Real Estate,REIT - Retail,660.0,10.9,2.3,2.6,6.0,None Controversy Level,,4th percentile,Low,4.0
+KMB,KMB,Kimberly-Clark Corp.,Consumer Defensive,Household & Personal Products,41000.0,28.5,10.4,10.4,7.6,Moderate Controversy Level,2.0,63rd percentile,Medium,63.0
+KEYS,KEYS,"Keysight Technologies, Inc.",Technology,Scientific & Technical Instruments,15400.0,7.6,1.2,1.8,4.7,Low Controversy Level,1.0,1st percentile,Negligible,1.0
+KEY,KEY,Keycorp,Financial Services,Banks - Regional,16752.0,21.4,1.6,9.2,10.7,Low Controversy Level,1.0,34th percentile,Medium,34.0
+KDP,KDP,Keurig Dr Pepper Inc.,Consumer Defensive,Beverages - Non-Alcoholic,28100.0,,,,,,,,,
+KVUE,KVUE,Kenvue Inc.,Consumer Defensive,Household & Personal Products,22000.0,,,,,,,,,
+K,K,Kellanova,Consumer Defensive,Packaged Foods,23000.0,28.4,10.6,13.4,4.4,Moderate Controversy Level,2.0,63rd percentile,Medium,63.0
+JNPR,JNPR,Juniper Networks Inc,Technology,Communication Equipment,11144.0,14.8,1.8,7.2,5.8,Low Controversy Level,1.0,11th percentile,Low,11.0
+JPM,JPM,Jpmorgan Chase & Co.,Financial Services,Banks - Diversified,311921.0,29.3,1.1,16.5,11.7,Significant Controversy Level,3.0,66th percentile,Medium,66.0
+JCI,JCI,Johnson Controls International Plc,Industrials,Building Products & Equipment,100000.0,14.4,4.5,4.6,5.4,Significant Controversy Level,3.0,10th percentile,Low,10.0
+JNJ,JNJ,Johnson & Johnson,Healthcare,Drug Manufacturers - General,131900.0,24.0,0.9,15.0,8.0,High Controversy Level,4.0,45th percentile,Medium,45.0
+JBHT,JBHT,Jb Hunt Transport Services Inc,Industrials,Integrated Freight & Logistics,34718.0,14.8,3.3,6.6,5.0,Low Controversy Level,1.0,11th percentile,Low,11.0
+J,J,Jacobs Solutions Inc.,Industrials,Engineering & Construction,60000.0,22.4,5.3,11.5,5.6,Significant Controversy Level,3.0,34th percentile,Medium,34.0
+JBL,JBL,Jabil Inc.,Technology,Electronic Components,236000.0,,,,,,,,,
+IRM,IRM,Iron Mountain Inc.,Real Estate,REIT - Specialty,27000.0,14.5,5.0,3.7,5.8,Moderate Controversy Level,2.0,10th percentile,Low,10.0
+IQV,IQV,Iqvia Holdings Inc.,Healthcare,Diagnostics & Research,87000.0,19.1,1.3,10.6,7.2,Moderate Controversy Level,2.0,25th percentile,Low,25.0
+INVH,INVH,Invitation Homes Inc.,Real Estate,REIT - Residential,1555.0,,,,,,,,,
+IVZ,IVZ,Invesco Ltd,Financial Services,Asset Management,8527.0,22.8,0.7,11.0,11.0,Moderate Controversy Level,2.0,39th percentile,Medium,39.0
+ISRG,ISRG,Intuitive Surgical Inc.,Healthcare,Medical Instruments & Supplies,13676.0,21.1,3.7,9.6,7.8,Low Controversy Level,1.0,32nd percentile,Medium,32.0
+INTU,INTU,Intuit Inc,Technology,Software - Application,18200.0,16.4,1.0,10.7,4.7,Moderate Controversy Level,2.0,15th percentile,Low,15.0
+IP,IP,International Paper Co.,Consumer Cyclical,Packaging & Containers,39000.0,24.5,15.1,4.5,4.8,Significant Controversy Level,3.0,47th percentile,Medium,47.0
+IFF,IFF,International Flavors & Fragrances Inc.,Basic Materials,Specialty Chemicals,21500.0,22.7,10.5,5.6,6.6,Significant Controversy Level,3.0,39th percentile,Medium,39.0
+IBM,IBM,International Business Machines Corporation,Technology,Information Technology Services,282200.0,14.1,1.8,6.2,6.1,Moderate Controversy Level,2.0,9th percentile,Low,9.0
+ICE,ICE,Intercontinental Exchange Inc.,Financial Services,Financial Data & Stock Exchanges,13226.0,19.8,1.7,9.3,8.8,Low Controversy Level,1.0,27th percentile,Low,27.0
+INTC,INTC,Intel Corp,Technology,Semiconductors,130700.0,18.9,4.9,7.3,6.6,Significant Controversy Level,3.0,24th percentile,Low,24.0
+PODD,PODD,Insulet Corporation,Healthcare,Medical Devices,3000.0,,,,,,,,,
+IR,IR,Ingersoll Rand Inc.,Industrials,Specialty Industrial Machinery,18000.0,,,,,,,,,
+INCY,INCY,Incyte Genomics Inc,Healthcare,Biotechnology,2524.0,24.8,1.1,16.3,7.4,Low Controversy Level,1.0,48th percentile,Medium,48.0
+ILMN,ILMN,Illumina Inc,Healthcare,Diagnostics & Research,10590.0,18.6,0.1,11.6,6.9,Significant Controversy Level,3.0,23rd percentile,Low,23.0
+ITW,ITW,Illinois Tool Works Inc.,Industrials,Specialty Industrial Machinery,45000.0,25.3,7.0,11.8,6.5,Moderate Controversy Level,2.0,50th percentile,Medium,50.0
+IDXX,IDXX,Idexx Laboratories Inc,Healthcare,Diagnostics & Research,11000.0,18.7,2.6,7.1,8.9,Low Controversy Level,1.0,23rd percentile,Low,23.0
+IEX,IEX,Idex Corporation,Industrials,Specialty Industrial Machinery,8800.0,29.3,10.3,13.7,5.3,None Controversy Level,,66th percentile,Medium,66.0
+HII,HII,"Huntington Ingalls Industries, Inc.",Industrials,Aerospace & Defense,44000.0,,,,,,,,,
+HBAN,HBAN,Huntington Bancshares Inc,Financial Services,Banks - Regional,19719.0,21.8,2.0,11.2,8.7,Moderate Controversy Level,2.0,35th percentile,Medium,35.0
+HUM,HUM,Humana Inc.,Healthcare,Healthcare Plans,67600.0,22.5,0.0,16.7,5.7,Moderate Controversy Level,2.0,38th percentile,Medium,38.0
+HUBB,HUBB,Hubbell Incorporated,Industrials,Electrical Equipment & Parts,18400.0,19.6,5.6,9.1,4.9,None Controversy Level,,27th percentile,Low,27.0
+HPQ,HPQ,Hp Inc.,Technology,Computer Hardware,58000.0,11.3,0.1,5.1,6.1,Moderate Controversy Level,2.0,4th percentile,Low,4.0
+HWM,HWM,Howmet Aerospace Inc.,Industrials,Aerospace & Defense,23200.0,,,,,,,,,
+HST,HST,"Host Hotels & Resorts, Inc.",Real Estate,REIT - Hotel & Motel,163.0,13.4,3.3,4.6,5.5,Low Controversy Level,1.0,7th percentile,Low,7.0
+HRL,HRL,Hormel Foods Corporation,Consumer Defensive,Packaged Foods,20000.0,30.0,13.3,10.7,6.0,Significant Controversy Level,3.0,69th percentile,Medium,69.0
+HON,HON,"Honeywell International, Inc.",Industrials,Conglomerates,95000.0,28.6,11.0,10.6,7.0,Significant Controversy Level,3.0,64th percentile,Medium,64.0
+HD,HD,"Home Depot, Inc.",Consumer Cyclical,Home Improvement Retail,465000.0,12.6,3.3,5.6,3.8,Moderate Controversy Level,2.0,6th percentile,Low,6.0
+HOLX,HOLX,Hologic Inc,Healthcare,Medical Instruments & Supplies,6990.0,25.0,4.6,12.1,8.4,Low Controversy Level,1.0,49th percentile,Medium,49.0
+HLT,HLT,Hilton Worldwide Holdings Inc.,Consumer Cyclical,Lodging,178000.0,17.6,6.1,7.0,4.4,Moderate Controversy Level,2.0,19th percentile,Low,19.0
+HPE,HPE,Hewlett Packard Enterprise Company,Technology,Communication Equipment,62000.0,10.7,0.9,4.1,5.6,Moderate Controversy Level,2.0,3rd percentile,Low,3.0
+HES,HES,Hess Corporation,Energy,Oil & Gas E&P,1756.0,33.1,18.9,7.2,7.0,Moderate Controversy Level,2.0,79th percentile,High,79.0
+HSIC,HSIC,Henry Schein Inc,Healthcare,Medical Distribution,25000.0,13.9,2.0,5.7,6.3,Moderate Controversy Level,2.0,9th percentile,Low,9.0
+JKHY,JKHY,Henry (Jack) & Associates,Technology,Information Technology Services,7120.0,18.7,4.3,8.7,5.7,None Controversy Level,,23rd percentile,Low,23.0
+DOC,DOC,"Healthpeak Properties, Inc.",Real Estate,REIT - Healthcare Facilities,193.0,,,,,,,,,
+HCA,HCA,"Hca Healthcare, Inc.",Healthcare,Medical Care Facilities,220000.0,28.8,3.9,17.7,7.2,Significant Controversy Level,3.0,64th percentile,Medium,64.0
+HAS,HAS,"Hasbro, Inc.",Consumer Cyclical,Leisure,5502.0,7.1,0.0,2.9,4.2,Moderate Controversy Level,2.0,1st percentile,Negligible,1.0
+HAL,HAL,Halliburton Company,Energy,Oil & Gas Equipment & Services,49000.0,25.6,9.8,8.9,6.9,Moderate Controversy Level,2.0,52nd percentile,Medium,52.0
+GS,GS,Goldman Sachs Group Inc.,Financial Services,Capital Markets,44400.0,25.5,0.9,12.8,11.8,Moderate Controversy Level,2.0,51st percentile,Medium,51.0
+GL,GL,Globe Life Inc.,Financial Services,Insurance - Life,3636.0,20.4,1.6,8.3,10.5,Moderate Controversy Level,2.0,29th percentile,Medium,29.0
+GPN,GPN,"Global Payments, Inc.",Industrials,Specialty Business Services,27000.0,20.9,3.7,10.7,6.5,Low Controversy Level,1.0,31st percentile,Medium,31.0
+GILD,GILD,Gilead Sciences Inc,Healthcare,Drug Manufacturers - General,18000.0,23.0,1.0,14.3,7.6,Moderate Controversy Level,2.0,40th percentile,Medium,40.0
+GPC,GPC,Genuine Parts Company,Consumer Cyclical,Auto Parts,60000.0,13.7,4.7,5.2,3.8,Moderate Controversy Level,2.0,8th percentile,Low,8.0
+GM,GM,General Motors Company,Consumer Cyclical,Auto Manufacturers,163000.0,28.5,9.8,11.5,7.2,High Controversy Level,4.0,63rd percentile,Medium,63.0
+GIS,GIS,"General Mills, Inc.",Consumer Defensive,Packaged Foods,34000.0,21.1,8.3,8.7,4.1,Moderate Controversy Level,2.0,32nd percentile,Medium,32.0
+GE,GE,General Electric Company,Industrials,Aerospace & Defense,125000.0,40.5,14.2,15.4,10.9,Significant Controversy Level,3.0,92nd percentile,Severe,92.0
+GD,GD,General Dynamics Corporation,Industrials,Aerospace & Defense,111600.0,35.2,9.4,18.9,6.9,Significant Controversy Level,3.0,84th percentile,High,84.0
+GNRC,GNRC,Generac Holdings Inc,Industrials,Specialty Industrial Machinery,8315.0,,,,,,,,,
+GEN,GEN,Gen Digital Inc.,Technology,Software - Infrastructure,3400.0,16.9,3.3,8.2,5.4,Moderate Controversy Level,2.0,17th percentile,Low,17.0
+GEV,GEV,Ge Vernova Inc.,Utilities,Utilities - Renewable,80000.0,,,,,,,,,
+GEHC,GEHC,Ge Healthcare Technologies Inc.,Healthcare,Health Information Services,51000.0,,,,,,,,,
+IT,IT,"Gartner, Inc.",Technology,Information Technology Services,20290.0,18.9,0.1,13.2,5.6,Low Controversy Level,1.0,24th percentile,Low,24.0
+GRMN,GRMN,Garmin Ltd,Technology,Scientific & Technical Instruments,19900.0,20.7,4.8,11.6,4.3,Low Controversy Level,1.0,30th percentile,Medium,30.0
+FCX,FCX,Freeport-Mcmoran Inc.,Basic Materials,Copper,27200.0,31.6,15.3,10.0,6.4,High Controversy Level,4.0,74th percentile,High,74.0
+BEN,BEN,"Franklin Resources, Inc.",Financial Services,Asset Management,10100.0,18.3,1.1,9.9,7.3,Moderate Controversy Level,2.0,22nd percentile,Low,22.0
+FOX,FOX,Fox Corporation Class B,Communication Services,Entertainment,10400.0,,,,,,,,,
+FOXA,FOXA,Fox Corporation Class A,Communication Services,Entertainment,10400.0,,,,,,,,,
+FTV,FTV,Fortive Corporation,Technology,Scientific & Technical Instruments,18000.0,34.8,16.1,14.0,4.7,Low Controversy Level,1.0,83rd percentile,High,83.0
+FTNT,FTNT,"Fortinet, Inc.",Technology,Software - Infrastructure,13522.0,18.9,2.5,10.0,6.4,Low Controversy Level,1.0,24th percentile,Low,24.0
+F,F,Ford Motor Company,Consumer Cyclical,Auto Manufacturers,177000.0,22.4,7.4,6.4,8.5,Significant Controversy Level,3.0,37th percentile,Medium,37.0
+FMC,FMC,Fmc Corporation,Basic Materials,Agricultural Inputs,6200.0,30.7,14.4,8.9,7.5,Low Controversy Level,1.0,72nd percentile,High,72.0
+FI,FI,"Fiserv, Inc.",Technology,Information Technology Services,42000.0,19.6,4.1,8.7,6.8,Moderate Controversy Level,2.0,27th percentile,Low,27.0
+FE,FE,Firstenergy Corp.,Utilities,Utilities - Regulated Electric,12042.0,25.6,10.8,9.0,5.8,Significant Controversy Level,3.0,51st percentile,Medium,51.0
+FSLR,FSLR,"First Solar, Inc.",Technology,Solar,6700.0,,,,,,,,,
+FITB,FITB,Fifth Third Bancorp,Financial Services,Banks - Regional,18657.0,16.8,1.2,8.1,7.5,Moderate Controversy Level,2.0,17th percentile,Low,17.0
+FIS,FIS,"Fidelity National Information Services, Inc.",Technology,Information Technology Services,60000.0,17.5,4.1,8.2,5.2,Low Controversy Level,1.0,19th percentile,Low,19.0
+FDX,FDX,Fedex Corporation,Industrials,Integrated Freight & Logistics,328000.0,19.7,5.7,8.4,5.6,Moderate Controversy Level,2.0,27th percentile,Low,27.0
+FRT,FRT,Federal Realty Investment Trust,Real Estate,REIT - Retail,297.0,12.4,2.3,4.3,5.8,Low Controversy Level,1.0,4th percentile,Low,4.0
+FAST,FAST,Fastenal Co,Industrials,Industrial Distribution,20935.0,24.7,9.3,8.3,7.1,Moderate Controversy Level,2.0,48th percentile,Medium,48.0
+FICO,FICO,Fair Isaac Corporation,Technology,Software - Application,3550.0,,,,,,,,,
+FDS,FDS,Factset Research Systems,Financial Services,Financial Data & Stock Exchanges,12279.0,18.4,4.3,8.8,5.3,Low Controversy Level,1.0,22nd percentile,Low,22.0
+FFIV,FFIV,"F5, Inc.",Technology,Software - Infrastructure,6077.0,17.1,4.1,7.6,5.4,Low Controversy Level,1.0,18th percentile,Low,18.0
+XOM,XOM,Exxon Mobil Corporation,Energy,Oil & Gas Integrated,62000.0,41.6,23.1,10.0,8.5,Significant Controversy Level,3.0,93rd percentile,Severe,93.0
+EXR,EXR,"Extra Space Storage, Inc.",Real Estate,REIT - Industrial,7618.0,15.2,4.2,3.7,7.3,Low Controversy Level,1.0,12th percentile,Low,12.0
+EXPD,EXPD,"Expeditors International of Washington, Inc.",Industrials,Integrated Freight & Logistics,18403.0,16.6,4.2,7.6,4.8,Moderate Controversy Level,2.0,16th percentile,Low,16.0
+EXPE,EXPE,"Expedia Group, Inc.",Consumer Cyclical,Travel Services,17100.0,27.6,4.3,13.3,10.1,Moderate Controversy Level,2.0,60th percentile,Medium,60.0
+EXC,EXC,Exelon Corporation,Utilities,Utilities - Regulated Electric,19962.0,22.9,7.4,9.1,6.4,Significant Controversy Level,3.0,39th percentile,Medium,39.0
+ES,ES,Eversource Energy,Utilities,Utilities - Regulated Electric,10000.0,18.6,4.7,8.6,5.4,Moderate Controversy Level,2.0,23rd percentile,Low,23.0
+EVRG,EVRG,"Evergy, Inc.",Utilities,Utilities - Regulated Electric,4658.0,,,,,,,,,
+EG,EG,"Everest Group, Ltd.",Financial Services,Insurance - Reinsurance,2844.0,18.0,1.4,6.7,9.9,Low Controversy Level,1.0,20th percentile,Low,20.0
+ETSY,ETSY,"Etsy, Inc.",Consumer Cyclical,Internet Retail,2420.0,,,,,,,,,
+ESS,ESS,"Essex Property Trust, Inc",Real Estate,REIT - Residential,1747.0,12.4,3.5,2.8,6.1,Low Controversy Level,1.0,6th percentile,Low,6.0
+EQR,EQR,Equity Residential,Real Estate,REIT - Residential,2400.0,11.9,3.0,2.9,6.1,Low Controversy Level,1.0,5th percentile,Low,5.0
+EQIX,EQIX,"Equinix, Inc. Reit",Real Estate,REIT - Specialty,13354.0,13.9,3.4,5.3,5.1,Low Controversy Level,1.0,9th percentile,Low,9.0
+EFX,EFX,"Equifax, Incorporated",Industrials,Consulting Services,15000.0,23.2,0.1,16.3,6.8,Significant Controversy Level,3.0,41st percentile,Medium,41.0
+EQT,EQT,Eqt Corp,Energy,Oil & Gas E&P,881.0,35.7,17.7,10.1,7.9,Low Controversy Level,1.0,85th percentile,High,85.0
+EPAM,EPAM,"Epam Systems, Inc.",Technology,Information Technology Services,53150.0,,,,,,,,,
+EOG,EOG,"Eog Resources, Inc.",Energy,Oil & Gas E&P,3050.0,34.2,20.2,6.7,7.3,Low Controversy Level,1.0,81st percentile,High,81.0
+ETR,ETR,Entergy Corporation,Utilities,Utilities - Regulated Electric,12000.0,26.7,14.0,7.3,5.3,Moderate Controversy Level,2.0,56th percentile,Medium,56.0
+EMR,EMR,Emerson Electric Co.,Industrials,Specialty Industrial Machinery,67000.0,28.4,8.8,13.1,6.6,Low Controversy Level,1.0,62nd percentile,Medium,62.0
+LLY,LLY,Eli Lilly & Co.,Healthcare,Drug Manufacturers - General,43000.0,24.3,2.5,12.6,9.1,Moderate Controversy Level,2.0,46th percentile,Medium,46.0
+ELV,ELV,"Elevance Health, Inc.",Healthcare,Healthcare Plans,104900.0,11.4,0.1,6.0,5.3,Moderate Controversy Level,2.0,4th percentile,Low,4.0
+EA,EA,Electronic Arts Inc,Communication Services,Electronic Gaming & Multimedia,13700.0,13.3,0.1,8.4,4.7,Moderate Controversy Level,2.0,7th percentile,Low,7.0
+EW,EW,Edwards Lifesciences Corp,Healthcare,Medical Devices,19800.0,18.6,2.9,8.1,7.6,Low Controversy Level,1.0,23rd percentile,Low,23.0
+EIX,EIX,Edison International,Utilities,Utilities - Regulated Electric,13003.0,27.5,11.0,11.4,5.1,Significant Controversy Level,3.0,59th percentile,Medium,59.0
+ECL,ECL,"Ecolab, Inc.",Basic Materials,Specialty Chemicals,48000.0,19.9,8.5,6.1,5.3,Moderate Controversy Level,2.0,27th percentile,Low,27.0
+EBAY,EBAY,Ebay Inc,Consumer Cyclical,Internet Retail,12300.0,17.6,2.7,7.7,7.2,Moderate Controversy Level,2.0,19th percentile,Low,19.0
+ETN,ETN,"Eaton Corporation, Plcs",Industrials,Specialty Industrial Machinery,94000.0,17.9,5.5,6.8,5.7,Low Controversy Level,1.0,20th percentile,Low,20.0
+DD,DD,"Dupont De Nemours, Inc.",Basic Materials,Specialty Chemicals,24000.0,28.6,14.7,8.0,5.9,Significant Controversy Level,3.0,63rd percentile,Medium,63.0
+DUK,DUK,Duke Energy Corporation,Utilities,Utilities - Regulated Electric,27037.0,27.0,11.5,10.7,4.8,Moderate Controversy Level,2.0,57th percentile,Medium,57.0
+DTE,DTE,Dte Energy Company,Utilities,Utilities - Regulated Electric,9608.0,29.8,15.0,10.0,4.7,Moderate Controversy Level,2.0,68th percentile,Medium,68.0
+DOW,DOW,Dow Inc.,Basic Materials,Chemicals,35900.0,,,,,,,,,
+DOV,DOV,Dover Corporation,Industrials,Specialty Industrial Machinery,25000.0,25.9,8.0,12.5,5.4,Low Controversy Level,1.0,53rd percentile,Medium,53.0
+D,D,"Dominion Energy, Inc",Utilities,Utilities - Regulated Electric,17700.0,26.4,11.9,8.8,5.6,Moderate Controversy Level,2.0,55th percentile,Medium,55.0
+DLTR,DLTR,Dollar Tree Inc.,Consumer Defensive,Discount Stores,65894.0,20.1,3.3,12.8,4.0,Moderate Controversy Level,2.0,28th percentile,Medium,28.0
+DG,DG,Dollar General Corp.,Consumer Defensive,Discount Stores,185800.0,17.6,3.5,8.6,5.5,Moderate Controversy Level,2.0,19th percentile,Low,19.0
+DFS,DFS,Discover Financial Services,Financial Services,Credit Services,21100.0,22.5,0.1,11.9,10.5,Moderate Controversy Level,2.0,38th percentile,Medium,38.0
+DLR,DLR,"Digital Realty Trust, Inc.",Real Estate,REIT - Specialty,3664.0,12.6,2.8,2.8,7.0,None Controversy Level,,6th percentile,Low,6.0
+FANG,FANG,"Diamondback Energy, Inc.",Energy,Oil & Gas E&P,1023.0,,,,,,,,,
+DXCM,DXCM,"Dexcom, Inc.",Healthcare,Medical Devices,9500.0,24.0,5.3,10.6,8.1,Low Controversy Level,1.0,45th percentile,Medium,45.0
+DVN,DVN,Devon Energy Corporation,Energy,Oil & Gas E&P,1900.0,33.8,17.7,8.6,7.5,Moderate Controversy Level,2.0,80th percentile,High,80.0
+DAL,DAL,"Delta Air Lines, Inc.",Industrials,Airlines,103000.0,30.3,9.9,14.6,5.8,Moderate Controversy Level,2.0,70th percentile,High,70.0
+DE,DE,Deere & Company,Industrials,Farm & Heavy Construction Machinery,83000.0,20.0,2.7,10.8,6.5,Moderate Controversy Level,2.0,28th percentile,Low,28.0
+DECK,DECK,Deckers Outdoor Corp,Consumer Cyclical,Footwear & Accessories,4800.0,,,,,,,,,
+DHR,DHR,Danaher Corporation,Healthcare,Diagnostics & Research,61000.0,11.9,1.4,5.2,5.3,Moderate Controversy Level,2.0,5th percentile,Low,5.0
+DHI,DHI,D.R. Horton Inc.,Consumer Cyclical,Residential Construction,13450.0,21.0,8.7,6.7,5.7,Moderate Controversy Level,2.0,32nd percentile,Medium,32.0
+CVS,CVS,Cvs Health Corporation,Healthcare,Healthcare Plans,219000.0,22.0,0.0,15.8,6.2,Significant Controversy Level,3.0,36th percentile,Medium,36.0
+CMI,CMI,Cummins Inc.,Industrials,Specialty Industrial Machinery,75500.0,19.3,5.6,7.7,5.9,Moderate Controversy Level,2.0,25th percentile,Low,25.0
+CSX,CSX,Csx Corporation,Industrials,Railroads,23400.0,21.9,7.0,10.0,4.8,Moderate Controversy Level,2.0,36th percentile,Medium,36.0
+CCI,CCI,Crown Castle Inc.,Real Estate,REIT - Specialty,4700.0,10.1,4.1,1.7,4.3,None Controversy Level,,3rd percentile,Low,3.0
+CTRA,CTRA,Coterra Energy Inc.,Energy,Oil & Gas E&P,894.0,36.1,20.3,8.3,7.5,Moderate Controversy Level,2.0,86th percentile,High,86.0
+COST,COST,Costco Wholesale Corp,Consumer Defensive,Discount Stores,316000.0,23.3,6.5,11.2,5.6,Significant Controversy Level,3.0,41st percentile,Medium,41.0
+CSGP,CSGP,Costar Group Inc,Real Estate,Real Estate Services,6152.0,21.9,4.9,9.3,7.7,Low Controversy Level,1.0,36th percentile,Medium,36.0
+CTVA,CTVA,"Corteva, Inc.",Basic Materials,Agricultural Inputs,22500.0,,,,,,,,,
+CPAY,CPAY,"Corpay, Inc.",Technology,Software - Infrastructure,10500.0,,,,,,,,,
+GLW,GLW,Corning Incorporated,Technology,Electronic Components,49800.0,16.5,5.5,4.8,6.1,Moderate Controversy Level,2.0,16th percentile,Low,16.0
+CPRT,CPRT,Copart Inc,Industrials,Specialty Business Services,12000.0,16.0,1.5,9.0,5.6,Low Controversy Level,1.0,14th percentile,Low,14.0
+CEG,CEG,Constellation Energy Corporation,Utilities,Utilities - Renewable,13871.0,,,,,,,,,
+STZ,STZ,"Constellation Brands, Inc.",Consumer Defensive,Beverages - Wineries & Distilleries,10600.0,24.7,9.4,10.0,5.2,Moderate Controversy Level,2.0,48th percentile,Medium,48.0
+ED,ED,"Consolidated Edison, Inc.",Utilities,Utilities - Regulated Electric,14592.0,23.8,6.9,10.9,6.1,Significant Controversy Level,3.0,44th percentile,Medium,44.0
+COP,COP,Conocophillips,Energy,Oil & Gas E&P,10000.0,33.9,17.6,8.1,8.3,Moderate Controversy Level,2.0,81st percentile,High,81.0
+CAG,CAG,"Conagra Brands, Inc.",Consumer Defensive,Packaged Foods,18600.0,30.8,10.7,15.4,4.7,Moderate Controversy Level,2.0,72nd percentile,High,72.0
+CMA,CMA,Comerica Incorporated,Financial Services,Banks - Regional,7619.0,25.2,2.5,11.0,11.7,Moderate Controversy Level,2.0,50th percentile,Medium,50.0
+CMCSA,CMCSA,Comcast Corp,Communication Services,Telecom Services,186000.0,23.1,4.0,10.9,8.2,Moderate Controversy Level,2.0,41st percentile,Medium,41.0
+CL,CL,Colgate-Palmolive Company,Consumer Defensive,Household & Personal Products,34000.0,26.2,8.3,11.3,6.5,Moderate Controversy Level,2.0,54th percentile,Medium,54.0
+CTSH,CTSH,Cognizant Technology Solutions,Technology,Information Technology Services,344400.0,14.7,1.1,7.6,5.9,Moderate Controversy Level,2.0,10th percentile,Low,10.0
+KO,KO,Coca-Cola Company,Consumer Defensive,Beverages - Non-Alcoholic,79100.0,21.6,7.2,9.5,4.9,Significant Controversy Level,3.0,35th percentile,Medium,35.0
+CMS,CMS,Cms Energy Corporation,Utilities,Utilities - Regulated Electric,8356.0,21.7,9.6,6.8,5.2,Moderate Controversy Level,2.0,35th percentile,Medium,35.0
+CME,CME,Cme Group Inc.,Financial Services,Financial Data & Stock Exchanges,3565.0,17.8,2.1,6.5,9.2,Low Controversy Level,1.0,20th percentile,Low,20.0
+CLX,CLX,Clorox Company,Consumer Defensive,Household & Personal Products,8100.0,21.6,7.7,8.6,5.3,Moderate Controversy Level,2.0,35th percentile,Medium,35.0
+CFG,CFG,"Citizens Financial Group, Inc.",Financial Services,Banks - Regional,17354.0,23.5,2.0,10.1,11.4,Moderate Controversy Level,2.0,42nd percentile,Medium,42.0
+C,C,Citigroup Inc.,Financial Services,Banks - Diversified,237000.0,29.2,1.8,13.8,13.7,High Controversy Level,4.0,66th percentile,Medium,66.0
+CSCO,CSCO,"Cisco Systems, Inc.",Technology,Communication Equipment,84900.0,13.9,0.4,6.9,6.5,Moderate Controversy Level,2.0,8th percentile,Low,8.0
+CTAS,CTAS,Cintas Corp,Industrials,Specialty Business Services,44500.0,18.1,3.0,9.2,5.9,Moderate Controversy Level,2.0,21st percentile,Low,21.0
+CINF,CINF,Cincinnati Financial Corp,Financial Services,Insurance - Property & Casualty,5426.0,25.6,1.8,11.0,12.9,Low Controversy Level,1.0,52nd percentile,Medium,52.0
+CHD,CHD,"Church & Dwight Co., Inc.",Consumer Defensive,Household & Personal Products,5550.0,19.9,6.9,6.3,6.7,Low Controversy Level,1.0,27th percentile,Low,27.0
+CB,CB,Chubb Limited,Financial Services,Insurance - Property & Casualty,40000.0,23.6,1.5,11.5,10.6,Moderate Controversy Level,2.0,43rd percentile,Medium,43.0
+CMG,CMG,"Chipotle Mexican Grill, Inc.",Consumer Cyclical,Restaurants,120000.0,20.7,6.8,9.6,4.3,Moderate Controversy Level,2.0,30th percentile,Medium,30.0
+CVX,CVX,Chevron Corporation,Energy,Oil & Gas Integrated,45600.0,36.6,17.0,9.2,10.4,Significant Controversy Level,3.0,87th percentile,High,87.0
+CHTR,CHTR,Charter Comm Inc Del Cl a,Communication Services,Telecom Services,101100.0,24.7,6.1,10.7,7.9,Moderate Controversy Level,2.0,48th percentile,Medium,48.0
+CRL,CRL,"Charles River Laboratories International, Inc.",Healthcare,Diagnostics & Research,20400.0,,,,,,,,,
+CF,CF,"Cf Industries Holding, Inc.",Basic Materials,Agricultural Inputs,2700.0,29.3,16.2,7.7,5.4,Low Controversy Level,1.0,66th percentile,Medium,66.0
+CNP,CNP,"Centerpoint Energy, Inc.",Utilities,Utilities - Regulated Electric,8827.0,28.7,12.9,10.7,5.1,Moderate Controversy Level,2.0,64th percentile,Medium,64.0
+CNC,CNC,Centene Corporation,Healthcare,Healthcare Plans,59900.0,19.9,0.1,13.3,6.5,Moderate Controversy Level,2.0,28th percentile,Low,28.0
+COR,COR,"Cencora, Inc.",Healthcare,Medical Distribution,46000.0,12.8,1.6,5.5,5.7,Significant Controversy Level,3.0,6th percentile,Low,6.0
+CE,CE,Celanese Corporation,Basic Materials,Chemicals,12400.0,26.1,14.7,5.9,5.6,Moderate Controversy Level,2.0,54th percentile,Medium,54.0
+CDW,CDW,Cdw Corporation,Technology,Information Technology Services,11400.0,9.2,2.5,3.2,3.5,None Controversy Level,,2nd percentile,Negligible,2.0
+CBRE,CBRE,"Cbre Group, Inc.",Real Estate,Real Estate Services,130000.0,8.0,1.5,1.9,4.6,Low Controversy Level,1.0,2nd percentile,Negligible,2.0
+CBOE,CBOE,"Cboe Global Markets, Inc.",Financial Services,Financial Data & Stock Exchanges,1647.0,21.0,2.7,7.6,10.6,Low Controversy Level,1.0,32nd percentile,Medium,32.0
+CAT,CAT,Caterpillar Inc.,Industrials,Farm & Heavy Construction Machinery,113200.0,36.2,10.4,17.7,8.1,High Controversy Level,4.0,86th percentile,High,86.0
+CTLT,CTLT,"Catalent, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,18000.0,,,,,,,,,
+CARR,CARR,Carrier Global Corporation,Industrials,Building Products & Equipment,53000.0,,,,,,,,,
+CCL,CCL,Carnival Corporation,Consumer Cyclical,Travel Services,106000.0,24.5,9.4,10.1,5.0,Significant Controversy Level,3.0,47th percentile,Medium,47.0
+KMX,KMX,Carmax Inc.,Consumer Cyclical,Auto & Truck Dealerships,29836.0,12.1,0.1,8.0,4.0,Moderate Controversy Level,2.0,5th percentile,Low,5.0
+CAH,CAH,"Cardinal Health, Inc.",Healthcare,Medical Distribution,47040.0,14.9,1.2,7.3,6.4,Significant Controversy Level,3.0,11th percentile,Low,11.0
+COF,COF,Capital One Financial,Financial Services,Credit Services,51300.0,22.5,0.1,12.3,10.1,Significant Controversy Level,3.0,38th percentile,Medium,38.0
+CPB,CPB,Campbell Soup Company,Consumer Defensive,Packaged Foods,14500.0,23.5,10.9,8.1,4.5,Moderate Controversy Level,2.0,42nd percentile,Medium,42.0
+CPT,CPT,Camden Property Trust,Real Estate,REIT - Residential,1640.0,16.1,4.0,3.9,8.2,Low Controversy Level,1.0,14th percentile,Low,14.0
+CZR,CZR,"Caesars Entertainment, Inc.",Consumer Cyclical,Resorts & Casinos,51000.0,,,,,,,,,
+CDNS,CDNS,Cadence Design Systems,Technology,Software - Application,11200.0,12.0,2.3,4.9,4.8,None Controversy Level,,5th percentile,Low,5.0
+CHRW,CHRW,"C.H. Robinson Worldwide, Inc.",Industrials,Integrated Freight & Logistics,14990.0,19.3,4.7,9.3,5.3,Low Controversy Level,1.0,26th percentile,Low,26.0
+BG,BG,Bunge Global Sa,Consumer Defensive,Farm Products,23000.0,32.9,14.4,13.3,5.3,Significant Controversy Level,3.0,78th percentile,High,78.0
+BLDR,BLDR,"Builders Firstsource, Inc.",Industrials,Building Products & Equipment,29000.0,,,,,,,,,
+BF.B,BF-B,Brown-Forman Corporation Class B,,,,,,,,,,,,
+BRO,BRO,"Brown & Brown, Inc.",Financial Services,Insurance Brokers,16152.0,20.5,0.1,9.8,10.6,Low Controversy Level,1.0,30th percentile,Medium,30.0
+BR,BR,Broadridge Financial Solutions Inc,Technology,Information Technology Services,14000.0,16.6,4.2,7.5,4.9,Moderate Controversy Level,2.0,16th percentile,Low,16.0
+AVGO,AVGO,Broadcom Inc.,Technology,Semiconductors,20000.0,20.0,7.3,6.0,6.6,Significant Controversy Level,3.0,28th percentile,Low,28.0
+BMY,BMY,Bristol-Myers Squibb Co.,Healthcare,Drug Manufacturers - General,34100.0,22.7,1.3,14.4,7.1,Moderate Controversy Level,2.0,39th percentile,Medium,39.0
+BSX,BSX,Boston Scientific Corp.,Healthcare,Medical Devices,48000.0,23.1,2.4,11.9,8.9,Moderate Controversy Level,2.0,41st percentile,Medium,41.0
+BXP,BXP,"Boston Properties, Inc.",Real Estate,REIT - Office,836.0,12.5,2.5,4.5,5.4,Low Controversy Level,1.0,6th percentile,Low,6.0
+BWA,BWA,Borgwarner Inc.,Consumer Cyclical,Auto Parts,39900.0,12.6,2.7,4.2,5.7,Moderate Controversy Level,2.0,6th percentile,Low,6.0
+BKNG,BKNG,Booking Holdings Inc.,Consumer Cyclical,Travel Services,24000.0,19.2,1.0,10.1,8.1,Significant Controversy Level,3.0,25th percentile,Low,25.0
+BA,BA,Boeing Company,Industrials,Aerospace & Defense,171000.0,39.6,8.8,22.5,8.3,High Controversy Level,4.0,91st percentile,High,91.0
+BX,BX,Blackstone Inc.,Financial Services,Asset Management,4735.0,23.4,2.5,9.6,11.3,Moderate Controversy Level,2.0,42nd percentile,Medium,42.0
+BLK,BLK,"Blackrock, Inc.",Financial Services,Asset Management,19300.0,18.3,0.9,7.4,10.0,Moderate Controversy Level,2.0,21st percentile,Low,21.0
+BIIB,BIIB,Biogen Inc.,Healthcare,Drug Manufacturers - General,7570.0,22.2,0.4,14.5,7.4,Significant Controversy Level,3.0,37th percentile,Medium,37.0
+TECH,TECH,Bio-Techne Corp.,Healthcare,Biotechnology,3200.0,,,,,,,,,
+BIO,BIO,"Bio-Rad Laboratories, Inc.Class A",Healthcare,Medical Devices,8000.0,17.4,1.2,9.2,7.0,Low Controversy Level,1.0,18th percentile,Low,18.0
+BBY,BBY,"Best Buy Company, Inc.",Consumer Cyclical,Specialty Retail,85000.0,15.9,2.4,9.1,4.4,Moderate Controversy Level,2.0,14th percentile,Low,14.0
+BRK-B,BRK-B,Berkshire Hathaway Class B,Financial Services,Insurance - Diversified,396500.0,20.7,1.0,4.9,14.8,Low Controversy Level,1.0,30th percentile,Medium,30.0
+BDX,BDX,"Becton, Dickinson and Co.",Healthcare,Medical Instruments & Supplies,70000.0,23.8,3.0,13.6,7.1,Significant Controversy Level,3.0,44th percentile,Medium,44.0
+BAX,BAX,Baxter International Inc.,Healthcare,Medical Instruments & Supplies,60000.0,23.6,2.8,13.6,7.1,Significant Controversy Level,3.0,43rd percentile,Medium,43.0
+BBWI,BBWI,"Bath & Body Works, Inc.",Consumer Cyclical,Specialty Retail,8981.0,28.3,12.2,10.3,5.9,Moderate Controversy Level,2.0,62nd percentile,Medium,62.0
+BK,BK,Bank of New York Mellon Corporation,Financial Services,Asset Management,52100.0,20.9,1.1,9.9,9.9,Moderate Controversy Level,2.0,31st percentile,Medium,31.0
+BAC,BAC,Bank of America Corporation,Financial Services,Banks - Diversified,212000.0,28.3,1.7,15.1,11.5,Significant Controversy Level,3.0,62nd percentile,Medium,62.0
+BALL,BALL,Ball Corporation,Consumer Cyclical,Packaging & Containers,16000.0,12.1,7.6,0.8,3.7,Moderate Controversy Level,2.0,5th percentile,Low,5.0
+BKR,BKR,Baker Hughes Company,Energy,Oil & Gas Equipment & Services,57000.0,,,,,,,,,
+AXON,AXON,"Axon Enterprise, Inc.",Industrials,Aerospace & Defense,3330.0,,,,,,,,,
+AVY,AVY,Avery Dennison Corp.,Consumer Cyclical,Packaging & Containers,35000.0,16.1,11.4,0.9,3.7,Low Controversy Level,1.0,14th percentile,Low,14.0
+AVB,AVB,"Avalonbay Communities, Inc.",Real Estate,REIT - Residential,2978.0,9.8,3.0,2.0,4.8,Low Controversy Level,1.0,3rd percentile,Negligible,3.0
+AZO,AZO,"Autozone, Inc.",Consumer Cyclical,Specialty Retail,71400.0,11.0,0.1,7.1,3.8,Moderate Controversy Level,2.0,4th percentile,Low,4.0
+ADP,ADP,Automatic Data Processing,Industrials,Staffing & Employment Services,63000.0,13.8,2.8,5.5,5.5,Low Controversy Level,1.0,8th percentile,Low,8.0
+ADSK,ADSK,Autodesk Inc,Technology,Software - Application,,16.8,3.7,8.2,4.9,None Controversy Level,,16th percentile,Low,16.0
+ATO,ATO,Atmos Energy Corporation,Utilities,Utilities - Regulated Gas,5019.0,34.6,14.8,13.4,6.4,Moderate Controversy Level,2.0,83rd percentile,High,83.0
+T,T,At&t Inc.,Communication Services,Telecom Services,148290.0,23.9,3.3,13.9,6.7,Significant Controversy Level,3.0,44th percentile,Medium,44.0
+AIZ,AIZ,"Assurant, Inc.",Financial Services,Insurance - Specialty,13600.0,24.1,1.6,10.8,11.7,Moderate Controversy Level,2.0,45th percentile,Medium,45.0
+AJG,AJG,Arthur J. Gallagher & Co.,Financial Services,Insurance Brokers,49821.0,21.2,0.1,10.9,10.1,Moderate Controversy Level,2.0,33rd percentile,Medium,33.0
+ANET,ANET,Arista Networks,Technology,Computer Hardware,4023.0,16.7,0.4,8.9,7.4,Low Controversy Level,1.0,16th percentile,Low,16.0
+ADM,ADM,Archer Daniels Midland Company,Consumer Defensive,Farm Products,40213.0,31.8,16.6,10.1,5.0,Significant Controversy Level,3.0,75th percentile,High,75.0
+ACGL,ACGL,Arch Capital Group Ltd,Financial Services,Insurance - Diversified,6400.0,22.5,1.5,10.1,10.9,Moderate Controversy Level,2.0,38th percentile,Medium,38.0
+APTV,APTV,Aptiv Plc,Consumer Cyclical,Auto Parts,154000.0,10.7,1.5,3.9,5.3,Low Controversy Level,1.0,3rd percentile,Low,3.0
+AMAT,AMAT,Applied Materials Inc,Technology,Semiconductor Equipment & Materials,34800.0,12.7,4.5,3.0,5.3,Low Controversy Level,1.0,6th percentile,Low,6.0
+AAPL,AAPL,Apple Inc.,Technology,Consumer Electronics,150000.0,17.2,0.5,7.4,9.4,Significant Controversy Level,3.0,18th percentile,Low,18.0
+APA,APA,Apa Corporation,Energy,Oil & Gas E&P,2271.0,38.8,22.0,8.9,8.0,Moderate Controversy Level,2.0,83rd percentile,High,83.0
+AON,AON,Aon Plc Class A,Financial Services,Insurance Brokers,50000.0,,,,,,,,,
+ANSS,ANSS,Ansys Inc,Technology,Software - Application,6200.0,15.9,3.5,7.3,5.1,None Controversy Level,,14th percentile,Low,14.0
+ADI,ADI,"Analog Devices, Inc.",Technology,Semiconductors,26000.0,22.9,9.3,6.7,7.0,Low Controversy Level,1.0,40th percentile,Medium,40.0
+APH,APH,Amphenol Corporation,Technology,Electronic Components,95000.0,19.6,7.3,4.6,7.6,Moderate Controversy Level,2.0,26th percentile,Low,26.0
+AMGN,AMGN,Amgen Inc,Healthcare,Drug Manufacturers - General,26700.0,22.0,0.7,13.5,7.8,Significant Controversy Level,3.0,36th percentile,Medium,36.0
+AME,AME,"Ametek, Inc.",Industrials,Specialty Industrial Machinery,21500.0,23.9,8.6,8.5,6.7,Low Controversy Level,1.0,44th percentile,Medium,44.0
+AMP,AMP,"Ameriprise Financial, Inc.",Financial Services,Asset Management,13800.0,20.3,2.1,7.8,10.3,Moderate Controversy Level,2.0,29th percentile,Medium,29.0
+AWK,AWK,"American Water Works Company, Inc",Utilities,Utilities - Regulated Water,6500.0,21.6,9.0,7.6,5.0,Low Controversy Level,1.0,34th percentile,Medium,34.0
+AMT,AMT,American Tower Corporation,Real Estate,REIT - Specialty,5643.0,10.9,2.9,2.8,5.2,Low Controversy Level,1.0,4th percentile,Low,4.0
+AIG,AIG,"American International Group, Inc.",Financial Services,Insurance - Diversified,25000.0,24.2,1.6,9.7,12.9,Moderate Controversy Level,2.0,46th percentile,Medium,46.0
+AXP,AXP,American Express Company,Financial Services,Credit Services,74600.0,18.6,0.1,8.9,9.7,Moderate Controversy Level,2.0,23rd percentile,Low,23.0
+AEP,AEP,"American Electric Power Company, Inc.",Utilities,Utilities - Regulated Electric,16800.0,26.1,12.7,8.1,5.4,Moderate Controversy Level,2.0,54th percentile,Medium,54.0
+AAL,AAL,American Airlines Group Inc.,Industrials,Airlines,132800.0,26.4,9.9,11.6,4.8,Moderate Controversy Level,2.0,54th percentile,Medium,54.0
+AEE,AEE,Ameren Corporation,Utilities,Utilities - Regulated Electric,9372.0,27.2,12.9,9.1,5.3,Moderate Controversy Level,2.0,58th percentile,Medium,58.0
+AMCR,AMCR,Amcor Plcs,Consumer Cyclical,Packaging & Containers,41000.0,,,,,,,,,
+AMZN,AMZN,Amazon.com Inc,Consumer Cyclical,Internet Retail,1525000.0,30.6,6.0,15.4,9.2,Significant Controversy Level,3.0,71st percentile,High,71.0
+MO,MO,"Altria Group, Inc.",Consumer Defensive,Tobacco,6400.0,31.3,6.1,17.6,7.6,Significant Controversy Level,3.0,74th percentile,High,74.0
+GOOG,GOOG,Alphabet Inc. Class C,Communication Services,Internet Content & Information,180895.0,,,,,,,,,
+GOOGL,GOOGL,Alphabet Inc. Class A,Communication Services,Internet Content & Information,180895.0,24.2,1.6,11.2,11.5,High Controversy Level,4.0,46th percentile,Medium,46.0
+LNT,LNT,Alliant Energy Corporation,Utilities,Utilities - Regulated Electric,3281.0,21.4,8.5,6.6,6.3,None Controversy Level,,33rd percentile,Medium,33.0
+ALLE,ALLE,Allegion Public Limited Company,Industrials,Security & Protection Services,12200.0,21.8,10.9,5.8,5.0,None Controversy Level,,35th percentile,Medium,35.0
+ALGN,ALGN,Align Technology Inc,Healthcare,Medical Devices,21670.0,,,,,,,,,
+ARE,ARE,"Alexandria Real Estate Equities, Inc.",Real Estate,REIT - Office,568.0,13.9,3.9,3.7,6.3,None Controversy Level,,9th percentile,Low,9.0
+ALB,ALB,Albemarle Corporation,Basic Materials,Specialty Chemicals,9000.0,26.6,15.4,4.8,6.3,Moderate Controversy Level,2.0,55th percentile,Medium,55.0
+AKAM,AKAM,Akamai Technologies Inc,Technology,Software - Infrastructure,10250.0,17.0,3.0,7.1,6.9,Low Controversy Level,1.0,17th percentile,Low,17.0
+ABNB,ABNB,"Airbnb, Inc. Class A",Consumer Cyclical,Travel Services,6907.0,,,,,,,,,
+APD,APD,"Air Products & Chemicals, Inc.",Basic Materials,Specialty Chemicals,23000.0,12.3,7.4,1.5,3.3,Low Controversy Level,1.0,5th percentile,Low,5.0
+A,A,Agilent Technologies Inc.,Healthcare,Diagnostics & Research,18000.0,13.6,1.1,6.4,6.1,Moderate Controversy Level,2.0,8th percentile,Low,8.0
+AFL,AFL,Aflac Inc.,Financial Services,Insurance - Life,12785.0,18.3,0.3,9.1,8.9,Low Controversy Level,1.0,22nd percentile,Low,22.0
+AES,AES,Aes Corporation,Utilities,Utilities - Diversified,9600.0,26.7,13.3,8.2,5.3,Moderate Controversy Level,2.0,56th percentile,Medium,56.0
+AMD,AMD,Advanced Micro Devices,Technology,Semiconductors,26000.0,,,,,,,,,
+ADBE,ADBE,Adobe Inc.,Technology,Software - Infrastructure,29945.0,13.1,1.9,6.0,5.2,Moderate Controversy Level,2.0,7th percentile,Low,7.0
+ACN,ACN,Accenture Plc,Technology,Information Technology Services,742000.0,9.8,0.8,4.6,4.4,Moderate Controversy Level,2.0,3rd percentile,Negligible,3.0
+ABBV,ABBV,Abbvie Inc.,Healthcare,Drug Manufacturers - General,50000.0,29.9,2.4,17.2,10.4,Significant Controversy Level,3.0,69th percentile,Medium,69.0
+ABT,ABT,Abbott Laboratories,Healthcare,Medical Devices,114000.0,24.8,2.3,14.2,8.3,Significant Controversy Level,3.0,48th percentile,Medium,48.0
+AOS,AOS,A.O. Smith Corporation,Industrials,Specialty Industrial Machinery,12000.0,25.4,7.2,11.9,6.4,Low Controversy Level,1.0,51st percentile,Medium,51.0
+MMM,MMM,3m Company,Industrials,Conglomerates,85000.0,37.3,17.2,13.6,6.5,Severe Controversy Level,5.0,89th percentile,High,89.0

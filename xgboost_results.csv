@@ -1,0 +1,4 @@
+Model,Feature_Set,Train_RMSE,Test_RMSE,Train_MAE,Test_MAE,Train_R2,Test_R2
+XGBoost,Traditional only,0.134,0.1462,0.1042,0.1184,0.5021,0.1079
+XGBoost,ESG only,0.156,0.1543,0.1108,0.1161,0.3249,0.0067
+XGBoost,Traditional + ESG,0.127,0.1513,0.0975,0.1209,0.5522,0.0455

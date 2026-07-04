@@ -1,0 +1,5 @@
+Model,Feature_Set,Train_RMSE,Test_RMSE,Train_MAE,Test_MAE,Train_R2,Test_R2
+LASSO Regression,Traditional + All ESG variables,0.2408,0.2294,0.18,0.1723,0.2924,0.1463
+LASSO Regression,Traditional + ESG components only,0.2408,0.2295,0.18,0.1724,0.2923,0.1459
+LASSO Regression,Traditional + Total ESG only,0.2418,0.2318,0.1816,0.1768,0.2862,0.1288
+LASSO Regression,Traditional only,0.2419,0.2319,0.1817,0.1766,0.286,0.128

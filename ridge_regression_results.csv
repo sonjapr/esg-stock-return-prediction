@@ -1,0 +1,4 @@
+Model,Feature_Set,Train_RMSE,Test_RMSE,Train_MAE,Test_MAE,Train_R2,Test_R2
+Ridge Regression,Traditional only,0.1559,0.16,0.1212,0.1253,0.3259,-0.0679
+Ridge Regression,ESG only,0.1879,0.1555,0.1335,0.1188,0.0206,-0.0081
+Ridge Regression,Traditional + ESG,0.1549,0.1586,0.1202,0.1236,0.334,-0.0496

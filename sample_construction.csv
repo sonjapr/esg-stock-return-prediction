@@ -1,0 +1,6 @@
+Step,Number of companies
+Initial S&P 500 company list,503
+Merged with ESG dataset,503
+After removing missing ESG risk score,400
+After removing missing price/return variables,400
+Final modelling sample,400
